@@ -8,6 +8,7 @@ Läuft auf https://heide.ki-kernel.de, die Testfassung auf https://heide.ki-kern
 | `werkzeuge/` | `bauen.py` setzt die Seite zusammen, `gelaende.py` und `klaenge.py` holen Daten |
 | `daten/` | Gelände in 5-Meter-Schritten (entsteht durch den Ablauf „Gelände und Klänge holen“) |
 | `klang/` | Quellen und Lizenzen der Tierstimmen |
+| `bilder/` | Fotos von Wikimedia Commons, vom Ablauf „Gelände und Klänge holen“ geladen. Fehlen sie, lädt die App sie direkt von Commons. Übersicht: `BILDER.md` |
 | `tests/` | automatische Prüfung im Browser |
 | `test/index.html` | gebaute Testfassung |
 | `index.html` | gebaute Seite, die alle sehen |

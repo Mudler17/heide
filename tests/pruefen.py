@@ -28,6 +28,14 @@ with sync_playwright() as pw:
     s = b.new_page(viewport={'width': o.breite, 'height': o.hoehe}); s.set_default_timeout(180000); konsole = []
     s.on('pageerror', lambda e: konsole.append(str(e)[:300])); s.on('console', lambda m: konsole.append(m.text[:300]) if m.type == 'error' and 'Failed to load resource' not in m.text else None)
     s.route('https://upload.wikimedia.org/**', lambda r: r.abort() if o.ohne_netz else r.fulfill(body=ton(), headers={'Content-Type': 'audio/wav', 'Access-Control-Allow-Origin': '*'}))
+    # Wikimedia Commons wird nachgestellt: ein Bild, ein Urheber mit HTML, eine Lizenz
+    from urllib.parse import urlparse, parse_qs
+    def commons(r):
+        if o.ohne_netz: return r.abort()
+        t = parse_qs(urlparse(r.request.url).query)['titles'][0]; gefragt.append(t)
+        r.fulfill(json={'query': {'pages': [{'title': t, 'imageinfo': [{'thumburl': 'https://upload.wikimedia.org/bild.svg', 'thumbwidth': 500, 'thumbheight': 333, 'descriptionurl': 'https://commons.wikimedia.org/wiki/File:X.jpg', 'extmetadata': {'Artist': {'value': '<a href="//x">Erika <b>Muster</b></a><img src=x onerror=alert(1)>'}, 'LicenseShortName': {'value': 'CC BY-SA 4.0'}, 'LicenseUrl': {'value': 'https://creativecommons.org/licenses/by-sa/4.0'}}}]}]}}, headers={'Access-Control-Allow-Origin': '*'})
+    gefragt = []; s.route('https://commons.wikimedia.org/w/api.php**', commons)
+    s.route('https://upload.wikimedia.org/bild.svg', lambda r: r.fulfill(body='<svg xmlns="http://www.w3.org/2000/svg" width="500" height="333"><rect width="500" height="333" fill="#486"/></svg>', headers={'Content-Type': 'image/svg+xml'}))
     s.add_init_script("localStorage.getItem('heide.ui')||localStorage.setItem('heide.ui',JSON.stringify({gq:'%s',unit:0,mult:1,uv:1,hint:1,th:1,rh:1}))" % o.stufe +
       """;window.__q=[];window.__T=1000;window.requestAnimationFrame=f=>{window.__q.push(f);return 1};performance.now=()=>window.__T;const gp=WebGL2RenderingContext.prototype;for(const k of['drawElements','drawArrays','drawArraysInstanced','drawElementsInstanced','blitFramebuffer']){const a=gp[k];gp[k]=function(...q){window.__z=(window.__z||0)+(k==='drawElements'?q[1]/3:0);if(!window.__skip)return a.apply(this,q)}}window.step=(ms,n=1,malen=0)=>{for(let i=0;i<n;i++){window.__skip=!(malen&&i===n-1);window.__T+=ms;const q=window.__q;window.__q=[];q.forEach(f=>f(window.__T))}}""")
     s.goto(f'http://127.0.0.1:{srv.server_port}/test/'); t0=time.time(); s.wait_for_function('window.__t', timeout=120000, polling=250)
@@ -55,6 +63,16 @@ with sync_playwright() as pw:
     s.evaluate("__t.info('klang')"); pruefe('Klangquellen genannt', s.evaluate("document.querySelectorAll('#dlg [data-ruf]').length") == 12); bild('quellen')
     s.evaluate("__t.info('t:kauz')"); pruefe('Stimme im Artenlexikon', s.evaluate("!!document.querySelector('#dlg [data-ruf=kauz]')")); bild('kauz')
     s.evaluate("document.querySelector('#iX').click();step(40,2)"); bild('verweilen')
+    fehlt = s.evaluate("[...Object.keys(__t.TI).map(k=>'t:'+k),...Object.keys(__t.PF).map(k=>'p:'+k),...Object.keys(__t.MT).map(k=>'m:'+k)].filter(k=>!__t.BILD[k])")
+    pruefe('jede Art hat ein Foto', not fehlt, fehlt)
+    for k in ('t:star', 'p:natternkopf'):
+        s.evaluate("k=>__t.info(k)", k); s.wait_for_timeout(1200)
+        f = s.evaluate("(()=>{const f=document.querySelector('#dlg .foto.da');return f?f.innerText:null})()")
+        pruefe(f'Foto in {k}', f is None if o.ohne_netz else f == 'Foto: Erika Muster, CC BY-SA 4.0, Wikimedia Commons', f); bild('foto-' + k[2:])
+    if o.ohne_netz: pruefe('ohne Netz: kein leerer Rahmen', s.evaluate("!document.querySelector('#dlg .foto')"))
+    s.evaluate("document.querySelector('#iX').click();step(40,2);for(const n in __t.MO.holz[4])__t.mikG()[n]=1;__t.mikroAuf('holz');step(40,5);document.querySelector('#mik [data-n]').click();step(40,3)"); s.wait_for_timeout(1200)
+    if not o.ohne_netz: pruefe('Foto in der Mikrowelt', s.evaluate("!!document.querySelector('#mik .foto.da')"))
+    if o.bilder: s.screenshot(path=f'{o.bilder}/foto-mikro.png')
     pruefe('keine Fehlermeldungen', not konsole, konsole[:5])
     b.close()
 print(f'{len(ok)} in Ordnung, {len(fehler)} fehlerhaft'); sys.exit(bool(fehler))

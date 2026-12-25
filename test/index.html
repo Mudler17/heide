@@ -10,6 +10,8 @@ button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visi
 h1,h2,h3{font-weight:700;line-height:1.1;margin:0}h2{font-size:21px;margin:22px 0 8px}h2:first-child{margin-top:4px}h3{font-size:16px;margin:0 0 4px}p{margin:0 0 10px;max-width:66ch}a{color:var(--he)}small,.mu{color:var(--mu);font-size:14px}
 [hidden]{display:none!important}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.foto{margin:12px 0 0;max-width:300px;min-height:150px}.foto.da{min-height:0}.foto img{display:block;width:auto;height:auto;max-width:100%;max-height:220px;border-radius:12px;opacity:0;transition:opacity .3s}.foto.da img{opacity:1}.foto figcaption{font-size:12px;line-height:1.35;opacity:.75;margin-top:5px;overflow-wrap:anywhere}.foto figcaption a{color:inherit}
+.mc .foto{float:right;width:min(38%,170px);margin:0 0 6px 12px;min-height:80px}.mc .foto img{max-height:130px;border-radius:8px}.mc .foto figcaption{font-size:11px}
 </style></head><body>
 <style>
 #app{position:fixed;inset:0}#gl{position:absolute;inset:0;width:100%;height:100%;touch-action:none;display:block;cursor:grab}
@@ -1306,7 +1308,7 @@ const inam=k=>k.startsWith('t:')?TI[k.slice(2)][0].split(',')[0]:k.startsWith('p
 const srcL=(q,g)=>`<p class="mu" style="margin-top:14px">${q.length?'Quellen: '+q.map(s=>`<a href="${SRC[s][1]}" target="_blank" rel="noopener">${SRC[s][0]}</a>`).join(', ')+'. ':''}${g?'Teils allgemeines Fachwissen ohne Einzelbeleg. ':''}${q.length||g?'':'Beschreibt, wie das Modell dieser App rechnet.'}</p>`;
 const ico=(t,c)=>{const L={gras:[-13,-8,-3,3,8,13].map(a=>`<path d="M24 44Q${24+a*.4} 26 ${24+a} ${10+Math.abs(a)*.6}" stroke="${c}" stroke-width="2.500" fill="none" stroke-linecap="round"/>`).join(''),kraut:`<path d="M24 44V20M24 34Q14 32 12 26M24 38Q34 36 36 30" stroke="#8fb35a" stroke-width="2.500" fill="none" stroke-linecap="round"/>${[0,1,2,3,4].map(i=>`<circle cx="${24+7*Math.sin(i*1.257)}" cy="${15-7*Math.cos(i*1.257)}" r="5" fill="${c}"/>`).join('')}<circle cx="24" cy="15" r="3" fill="#f7cf2e"/>`,strauch:`<path d="M24 44V30M24 40L13 24M24 40L35 24" stroke="#7a5b3c" stroke-width="3" stroke-linecap="round"/>${[[12,22],[24,17],[36,22],[17,29],[31,29],[24,27]].map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="6.500" fill="#6f8f4a"/><circle cx="${p[0]+1}" cy="${p[1]-2}" r="3" fill="${c}"/>`).join('')}`,baum:`<path d="M24 45V26" stroke="${c==='#e9efe6'?'#e9efe6':'#8a6243'}" stroke-width="4" stroke-linecap="round"/><path d="M8 24a10 10 0 0 1 6-13a11 11 0 0 1 20 0a10 10 0 0 1 6 13a9 9 0 0 1-12 7h-8a9 9 0 0 1-12-7z" fill="${c==='#3f6b46'?c:'#6f9a4a'}"/>${c==='#6f9a4a'||c==='#3f6b46'?'':`<circle cx="17" cy="18" r="2.500" fill="${c}"/><circle cx="28" cy="14" r="2.500" fill="${c}"/><circle cx="32" cy="23" r="2.500" fill="${c}"/><circle cx="22" cy="25" r="2.500" fill="${c}"/>`}`,moos:`<path d="M6 42a8 8 0 0 1 14-5a9 9 0 0 1 14-1a8 8 0 0 1 9 6z" fill="${c}"/><path d="M14 36V26M25 34V22M35 36V27" stroke="#c9a56a" stroke-width="1.800"/><circle cx="14" cy="25" r="2" fill="#c9a56a"/><circle cx="25" cy="21" r="2" fill="#c9a56a"/><circle cx="35" cy="26" r="2" fill="#c9a56a"/>`};return`<svg viewBox="0 0 48 48" width="48" height="48" aria-hidden="true">${L[t]}</svg>`};
 let iSt=[];
-function info(k,back){if($('rPan'))$('rPan').hidden=true;if(!back)iSt.push(k);let h='';if(k.startsWith('t:'))h=tInfo(k.slice(2));else if(k.startsWith('p:')){const p=PF[k.slice(2)];h=`<div class="row" style="flex-wrap:nowrap">${blumBild(k.slice(2))||ico(p[3],p[4])}<div><h2 style="font-size:26px;margin:0">${p[0]}</h2><i class="mu">${p[1]}</i></div></div><p style="margin-top:12px"><b>${p[5]}</b></p><p>${p[6]}</p><div class="chain"><small>Lebensraum</small><br><button class="tl" data-inf="${p[2]}">${LRN[p[2]]}</button><br><small>${p[7]==='ganzjährig'?'Zu sehen':'Blüte'}</small><br>${p[7]}</div>${gaesteText(k.slice(2))}${pfl(k)}${srcL(p[8],p[9])}`}
+function info(k,back){if($('rPan'))$('rPan').hidden=true;if(!back)iSt.push(k);let h='';if(k.startsWith('t:'))h=tInfo(k.slice(2));else if(k.startsWith('p:')){const p=PF[k.slice(2)];h=`<div class="row" style="flex-wrap:nowrap">${blumBild(k.slice(2))||ico(p[3],p[4])}<div><h2 style="font-size:26px;margin:0">${p[0]}</h2><i class="mu">${p[1]}</i></div></div>${bildBox(k,p[0])}<p style="margin-top:12px"><b>${p[5]}</b></p><p>${p[6]}</p><div class="chain"><small>Lebensraum</small><br><button class="tl" data-inf="${p[2]}">${LRN[p[2]]}</button><br><small>${p[7]==='ganzjährig'?'Zu sehen':'Blüte'}</small><br>${p[7]}</div>${gaesteText(k.slice(2))}${pfl(k)}${srcL(p[8],p[9])}`}
  else{const o=INFO[k],n=o[4]&&(()=>{try{return o[4]()}catch(e){return''}})();h=`<h2 style="font-size:26px;margin-top:0">${o[0]}</h2><p style="font-size:18px;line-height:1.4"><b>${lk(o[1])}</b></p>${n?`<div class="chain"><small>${mode==='hist'?'Im Jahr '+Math.floor(hy):'Bei dir gerade'}</small><br>${n}</div>`:''}${o[2].map(t=>`<p>${lk(t)}</p>`).join('')}${o[3]?`<p class="ana">${o[3]}</p>`:''}${LRN[k]?`<h3 style="margin-top:14px">Pflanzen hier</h3><div class="seg">${Object.entries(PF).filter(q=>q[1][2]===k).map(([q,v])=>`<button data-inf="p:${q}">${v[0]}</button>`).join('')}</div>`:''}<h3 style="margin-top:16px">Hängt zusammen mit</h3><div class="seg">${o[5].map(q=>`<button data-inf="${q}">${inam(q)}</button>`).join('')}</div>${wiks(WIK[k])}${srcL(o[6],o[7])}`}
  const D=dlg(h+`<div class="seg" style="margin-top:14px">${iSt.length>1?'<button id="iB">Zurück</button>':''}<button id="iX" class="on">Schließen</button></div>`);D.scrollTop=0;D.querySelector('#iX').onclick=()=>{iSt=[];dlg('')};const b=D.querySelector('#iB');if(b)b.onclick=()=>{iSt.pop();info(iSt[iSt.length-1],1)};D.querySelector('#iX').focus({preventScroll:true})}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-inf]');if(b&&b.dataset.inf.startsWith('m:')){e.preventDefault();mikroAuf(...b.dataset.inf.slice(2).split(':'));return}if(b){e.preventDefault();if($('dlg').hidden)iSt=[];info(b.dataset.inf)}});
@@ -1420,13 +1422,224 @@ const mSpan=r=>r[0]===0&&r[1]===11?'ganzjährig':`${MON[r[0]]} bis ${MON[r[1]]}`
 const tfit=t=>{const f=t[13];if(!f||(!G&&t[2]==='s'&&t[14]!=null))return null;if(G){const k=Object.keys(TIK).find(q=>TI[TIK[q].slice(2)]===t),a=k&&G.art.find(x=>x.n===k);if(a)return a.v/100}return clamp(f(lnd(),mode==='hist'?hv.wet:G?G.wl:.8,G))};
 const GI={o:'<path d="M4 36Q10 26 20 25Q32 22 36 17Q41 12 45 17Q46 22 41 24Q38 33 30 35L31 40H26L24 36H16L15 40H10L11 36Z" fill="#a9825a"/><circle cx="41" cy="17" r="1.500" fill="#241a2b"/>',b:'<path d="M2 38Q4 32 12 34Q16 20 28 21Q40 20 44 29Q45 34 40 35L38 40H18Q12 40 10 38Q5 41 2 38Z" fill="#8a6243"/><circle cx="39" cy="27" r="1.500" fill="#241a2b"/>',v:'<path d="M6 30Q14 16 27 20Q31 11 38 14L44 17L37 20Q38 32 24 35L10 41L16 33Z" fill="#d39ae0"/><circle cx="35" cy="17" r="1.600" fill="#241a2b"/><path d="M23 35V43M28 34V43" stroke="#d39ae0" stroke-width="1.800"/>',k:'<path d="M5 30Q12 18 22 26T38 20Q44 17 43 22Q41 27 35 26Q28 34 19 32Q11 30 5 36" fill="none" stroke="#b4d36a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>',i:'<ellipse cx="24" cy="28" rx="9" ry="13" fill="#f7cf2e"/><path d="M24 16V41M15 22L7 17M14 29H5M15 35L8 41M33 22L41 17M34 29H43M33 35L40 41M20 15L16 7M28 15L32 7" stroke="#f0dcb0" stroke-width="2.200" stroke-linecap="round"/>',s:'<path d="M8 40V27Q8 18 18 18H32L38 11L42 18L40 25L36 27V40H31V31H15V40Z" fill="#cda96a"/>',w:'<path d="M7 40V25Q8 17 18 17H33L40 14L43 20L41 27L36 28V40H31V31H13V40Z" fill="#b08a62"/>'};
 const kOf=t=>Object.keys(TI).find(k=>TI[k]===t),tico=t=>SPX[kOf(t)]?`<img src="${SPX[kOf(t)]}" alt="" width="52" height="52">`:t[14]!=null&&SPR[t[14]]?`<img src="${SPR[t[14]]}" alt="" width="52" height="52">`:`<svg viewBox="0 0 48 48" width="52" height="52" aria-hidden="true">${GI[t[1]==='Lutra lutra'?'o':t[1]==='Castor fiber'?'b':t[2]]}</svg>`;
-function tInfo(k){const t=TI[k],f=tfit(t),m=mode==='hist'?7:G?G.m:7,akt=inM(m,t[9]);return`<div class="row" style="flex-wrap:nowrap">${tico(t)}<div><h2 style="font-size:26px;margin:0">${t[0]}</h2><i class="mu">${t[1]}</i></div></div><p style="margin-top:12px"><b>${t[5]}</b></p>${zText(k)?`<p>${zText(k)} <button class="tl" data-inf="zonen">Welche Zone?</button></p>`:''}${f!=null?`<div class="chain"><small>${k==='wisent'||k==='pferd'||k==='hirsch'?'Kondition im Modell':'Eignung der Landschaft, geschätzt'}</small>${`<div class="bar${f<.35?' lo':''}" style="grid-template-columns:1fr 4em;margin-bottom:0"><b><i style="width:${f*100}%"></i></b><span>${Math.round(f*100)} %</span></div>`}</div>`:''}${klKnopf(k)}<h3>Lebensweise</h3><p>${lk(t[6])}</p>${lebText(k)}<h3>Bedeutung für die Heide</h3><p>${lk(t[7])}</p><h3>Beobachten</h3><p>${lk(t[8])}</p><div class="kal" role="img" aria-label="Zu beobachten: ${mSpan(t[9])}">${MK.map((n,i)=>`<span class="${inM(i,t[9])?'a':''}${i===m?' n':''}">${n[0]}</span>`).join('')}</div><p class="mu">${mSpan(t[9])[0].toUpperCase()+mSpan(t[9]).slice(1)}, vor allem ${tz(t[10])}. ${mode==='sim'?(akt?'Jetzt ist die richtige Jahreszeit.':'Zurzeit nicht zu erwarten.'):''}</p><p class="mu">${['In der Döberitzer Heide oder in Sielmanns Naturlandschaften nachgewiesen.','Typisch für märkische Heiden. Einen eigenen Nachweis für dieses Gebiet habe ich nicht gefunden.','Vorkommen in diesem Gebiet nicht belegt.'][t[3]]}</p><h3 style="margin-top:16px">Hängt zusammen mit</h3><div class="seg">${t[11].map(q=>`<button data-inf="${q}">${inam(q)}</button>`).join('')}</div>${t[4]?wiks([t[4]]):''}${srcL(t[12],1)}`}
+function tInfo(k){const t=TI[k],f=tfit(t),m=mode==='hist'?7:G?G.m:7,akt=inM(m,t[9]);return`<div class="row" style="flex-wrap:nowrap">${tico(t)}<div><h2 style="font-size:26px;margin:0">${t[0]}</h2><i class="mu">${t[1]}</i></div></div>${bildBox('t:'+k,t[0])}<p style="margin-top:12px"><b>${t[5]}</b></p>${zText(k)?`<p>${zText(k)} <button class="tl" data-inf="zonen">Welche Zone?</button></p>`:''}${f!=null?`<div class="chain"><small>${k==='wisent'||k==='pferd'||k==='hirsch'?'Kondition im Modell':'Eignung der Landschaft, geschätzt'}</small>${`<div class="bar${f<.35?' lo':''}" style="grid-template-columns:1fr 4em;margin-bottom:0"><b><i style="width:${f*100}%"></i></b><span>${Math.round(f*100)} %</span></div>`}</div>`:''}${klKnopf(k)}<h3>Lebensweise</h3><p>${lk(t[6])}</p>${lebText(k)}<h3>Bedeutung für die Heide</h3><p>${lk(t[7])}</p><h3>Beobachten</h3><p>${lk(t[8])}</p><div class="kal" role="img" aria-label="Zu beobachten: ${mSpan(t[9])}">${MK.map((n,i)=>`<span class="${inM(i,t[9])?'a':''}${i===m?' n':''}">${n[0]}</span>`).join('')}</div><p class="mu">${mSpan(t[9])[0].toUpperCase()+mSpan(t[9]).slice(1)}, vor allem ${tz(t[10])}. ${mode==='sim'?(akt?'Jetzt ist die richtige Jahreszeit.':'Zurzeit nicht zu erwarten.'):''}</p><p class="mu">${['In der Döberitzer Heide oder in Sielmanns Naturlandschaften nachgewiesen.','Typisch für märkische Heiden. Einen eigenen Nachweis für dieses Gebiet habe ich nicht gefunden.','Vorkommen in diesem Gebiet nicht belegt.'][t[3]]}</p><h3 style="margin-top:16px">Hängt zusammen mit</h3><div class="seg">${t[11].map(q=>`<button data-inf="${q}">${inam(q)}</button>`).join('')}</div>${t[4]?wiks([t[4]]):''}${srcL(t[12],1)}`}
 let tF='';
 const lexi=()=>`<h2>Artenlexikon</h2><p>${Object.keys(TI).length} Tiere mit Lebensweise, Rolle und Beobachtungstipp. Die Pflanzen stehen im Reiter „Pflanzen“.</p><div class="seg" style="margin-bottom:8px">${['',...Object.keys(TG)].map(k=>`<button class="sm ${tF===k?'on':''}" data-tf="${k}">${k?TG[k]:'Alle'}</button>`).join('')}</div>${Object.entries(TI).filter(q=>!tF||q[1][2]===tF).map(([k,t])=>{const f=tfit(t);return`<button class="li pl" data-inf="t:${k}">${tico(t)}<span style="flex:1"><b>${t[0]}</b><br><small>${t[5].split(/[.:]/)[0]}.</small></span>${f!=null?`<span class="mu">${Math.round(f*100)} %</span>`:''}</button>`}).join('')}`;
 VIEW.arten=()=>{const m=mode==='hist'?7:G.m,h=scene.hr,zt=h==null?'':h<sunT()[0]-1||h>sunT()[1]+1?'N':h<sunT()[0]+1.5||h>sunT()[1]-1.5?'D':'T';const nowL=Object.entries(TI).filter(([k,t])=>t[2]!=='w'&&inM(m,t[9])&&(!zt||t[10].includes(zt))&&(tfit(t)==null||tfit(t)>.3)&&!(t[9][0]===0&&t[9][1]===11&&!zt));
  return(G?`<h2>Neun Zeigerarten ${ib('artenv')}</h2><p>Wie gut die Landschaft gerade zu ihnen passt, von 0 bis 100.</p>${G.art.map(a=>`${bar(a.n,a.v/100,a.v,a.v<35?'lo':'',TIK[a.n])}<small style="display:block;margin:-2px 0 2px">${a.w}</small><div class="seg" style="margin:4px 0 14px">${ARTI[a.n].map(k=>`<button class="sm" data-inf="${k}">${inam(k)}</button>`).join('')}</div>`).join('')}
  <h2>Jetzt zu erwarten</h2><p>${MON[m]}${zt?', '+tz(zt):''}. ${zt?'':'Stell das Tempo auf Minuten oder Stunden, dann zählt auch die Tageszeit.'}</p><div class="seg">${nowL.map(([k,t])=>`<button class="sm" data-inf="t:${k}">${t[0].split(',')[0]}</button>`).join('')||'<span class="mu">Gerade ist wenig unterwegs.</span>'}</div>`:'')+lexi()};
 BIND.arten=S=>S.querySelectorAll('[data-tf]').forEach(b=>b.onclick=()=>{tF=b.dataset.tf;keep(sheet)});
+
+/* ===== Fotos von Wikimedia Commons in den Erklärungen =====
+   Je Zeile eine Art (t: Tier, p: Pflanze, m: Mikrowelt) und der Dateiname auf Commons.
+   Urheber, Lizenz und Vorschaubild kommen aus bilder/quellen.json (werkzeuge/bilder.py), sonst live von Commons. */
+const BILD=Object.fromEntries(`
+t:wisent: Bison_bonasus_(Linnaeus_1758).jpg
+t:pferd: Equus_przewalskii_Shinjang.jpg
+t:hirsch: Cervus_elaphus_Luc_Viatour_6.jpg
+t:wolf: Eurasian_wolf_2.jpg
+t:otter: Fischotter,_Lutra_Lutra.JPG
+t:biber: Beaver_pho34.jpg
+t:damwild: Fallow_deer_in_field_(cropped).jpg
+t:wiedehopf: Upupa_in_posa.jpg
+t:kranich: Common_crane_grus_grus.jpg
+t:seeadler: White-tailed-eagle.jpg
+t:ziegenmelker: Şivanxapînok.jpg
+t:heidelerche: Lullula_arborea.jpg
+t:neuntoeter: Red-backed_shrike.jpg
+t:raubwuerger: Lanius_excubitor_1_(Marek_Szczepanek).jpg
+t:steinschmaetzer: Steinschmaetzer_Northern_wheatear_male.jpg
+t:brachpieper: Anthus_campestris-3.jpg
+t:eidechse: M_Zauneidechse1_Edit1.jpg
+t:schlingnatter: CoronellaAustriaca3.jpg
+t:triops: Triops_cancriformis_spain_green_03.jpg
+t:warzenbeisser: Warzenbeißer_(Decticus_verrucivorus)_m_02_(HS).jpg
+t:sandlauf: Cicindela_sylvatica_rubescens_front.jpg
+t:widder: Rhagades_pruni.jpg
+t:samtfalter: Hipparchia_semele.jpg
+t:sandbiene: Andrena_flavipes_fg01.jpg
+t:eichenbock: Cerambyx_scopolii.jpg
+t:blaeuling: Glaucopsyche_alcon-01_(xndr).jpg
+t:galloway: Galloway_mom.jpg
+t:bueffel: Wasserbüffel_(25787818312).jpg
+t:konik: Konik2.jpg
+t:schnucke: Graue_gehörnte_Heidschnucke_qtl1.jpg
+t:reh: Chevreuil(brocard)-HAYE_sylvain.jpg
+t:sau: Wildsau_im_wilderlebnispark_daun.jpg
+t:fuchs: Vulpes_vulpes_1_(Martin_Mecnarowski).jpg
+t:hase: Lepus_EM115247_(27783674376).jpg
+t:rabe: Corvus_corax_clarionensis,_Point_Reyes_National_Seashore.jpg
+t:specht: Большая_пёстрая_дятлиха,_Усынинская_поляна.jpg
+t:haeher: Eichelhäher_im_Gebüsch.jpg
+t:meise: Parus_major_Luc_Viatour.jpg
+t:bussard: Buteo_Buteo.jpg
+t:kornweihe: Wow2_filtered.jpg
+t:kauz: Waldkauz-Strix_aluco.jpg
+t:kuckuck: Kägu_õunapuul.jpg
+t:mausohr: Myotis_myotis_Großes_Mausohr2.jpg
+t:moorfrosch: RanaArvalisFemale.jpg
+t:ringelnatter: 2017.07.17.-21-Tiefer_See_oder_Grubensee-Storkow_(Mark)--Ringelnatter.jpg
+t:goldammer: Goldammer_EO5P7899-2.jpg
+t:schwarzkehlchen: Stonechat_(Saxicola_rubicola)_male,_Beaulieu,_Hampshire.jpg
+t:stieglitz: 12_bis_13_Zentimeter_Körperlänge_erreicht_der_Stieglitz_(Distelfink)._13.jpg
+t:star: Sturnus_vulgaris_2_(Marek_Szczepanek).jpg
+t:graureiher: Grey_Heron,_Ardea_cinerea,_at_Pilanesberg_National_Park,_Northwest_Province,_South_Africa_(28569532395).jpg
+t:eichhoernchen: Perched_red_squirrel_(Sciurus_vulgaris).jpg
+t:igel: Erinaceus_europaeus_LC0119.jpg
+t:pfauenauge: Tagpfauenauge_Aglais_io.jpg
+t:zitronenfalter: Zitronenfalter_auf_Sommerflieder.jpg
+t:libelle: 9,5_bis11_Zentimeter_kann_die_Flügelspannweite_der_blaugrünen_Mosaikjungfer_sein._03.jpg
+t:dachs: Badger-badger.jpg
+t:waschbaer: Raccoon_in_Central_Park_(35264).jpg
+t:kaninchen: Oryctolagus_cuniculus_Tasmania_2.jpg
+t:hermelin: Mustela.erminea.jpg
+t:schwarzspecht: Schwarzspecht.jpg
+t:wendehals: Jynx_torquilla_vlaskop_cropped.jpg
+t:rotmilan: Milvus_milvus_R(ThKraft).jpg
+t:rohrweihe: Circus_aeruginosus_flight_frontal_crop.jpg
+t:baumfalke: Eurasian_Hobby_(14574008925)_(cropped).jpg
+t:weissstorch: Ciconia_ciconia_(aka).jpg
+t:graugans: Greylag-Goose.jpg
+t:kiebitz: Northern-Lapwing-Vanellus-vanellus_crop.jpg
+t:bekassine: Gallinago_gallinago_a1.JPG
+t:eisvogel: Ein_Eisvogel_im_Schwebflug.jpg
+t:grauammer: Emberiza_calandra,_mâle_chantant_(Matthieu_Gauvain).jpg
+t:sperbergrasmuecke: Curruca_nisoria_378155893_(cropped).jpg
+t:rotbauchunke: Bombina_bombina_1_(Marek_Szczepanek)_tight_crop.jpg
+t:kammmolch: TriturusCristatus.jpg
+t:erdkroete: Bufo_bufo_sitting-Iric2006.jpg
+t:blindschleiche: AnguisFragilis_Collage.jpg
+t:sandschrecke: Blauflügelige_Ödlandschrecke.jpg
+t:feldgrille: Feldgrille.jpg
+t:sandohrwurm: Labidura_riparia_070819.jpg
+t:widderbock: Clytus_arietis02.jpg
+t:schwalbenschwanz: Papilio_Machaon_imago_01.jpeg
+t:feuerfalter: Kleiner_Feuerfalter1.jpg
+t:schachbrett: Melanargia_galathea_top_MichaD.jpg
+t:trauermantel: Kootenay.Trauermantel.P1023221.jpg
+t:grossfuchs: Nymphalis_polychloros.jpg
+t:schiller: Apatura_iris_Weinsberg_20080618_1.jpg
+t:kaisermantel: Argynnis_paphia_Mitterbach_01.jpg
+t:aurorafalter: Anthocharis-cardamines-280405-1.jpg
+t:admiral: VanessaAtalanta_Closeup.jpg
+t:distelfalter: Distelfalter-JR-A40-613-2009-05-24.jpg
+t:weinschwaermer: Deilephila_elpenor_04.jpg
+t:hornisse: Vespa_crabro_80708.jpg
+t:holzbiene: Xylocopa_January_2008-3.jpg
+t:erdhummel: Bombus_terrestris_-_Tilia_cordata_-_Keila-crop.jpg
+t:rosenkaefer: Rosenkäfer_Cetonia_aurata.jpg
+t:prachtlibelle: ♂_Gebänderte_Prachtlibelle_Calopteryx_splendens_4.JPG
+t:plattbauch: Libellula_depressa_qtl1.jpg
+t:stierkaefer: Typhaeus_typhoeus_(M),_France.jpg
+t:mantis: Mantid_August_2007-2.jpg
+t:heupferd: Heuschrecke-JR-T20-I11-2024-07-31.jpg
+t:rauchschwalbe: Rauchschwalbe_Hirundo_rustica.jpg
+t:zwergfledermaus: Pipistrellus_pipistrellus01.jpg
+t:wasserfledermaus: XN_Myotis_daubentonii_157.jpg
+t:fransenfledermaus: Fransenfledermaus.jpg
+t:abendsegler: Nyctalus_noctula.jpg
+p:silber: Corynephorus_canescens_80318704.jpg
+p:segge: CarexArenaria.jpg
+p:thymian: 20150520Thymus_serpyllum4.jpg
+p:schwingel: Festuca_ovina_kz01.jpg
+p:reitgras: CalamagrostisEpigejos2.jpg
+p:skabiose: Scabiosa_canescens_sl_1.jpg
+p:fingerkraut: Potentilla_alba_eF.jpg
+p:calluna: CallunaVulgaris.jpg
+p:ginster: Cytisus_scoparius3.jpg
+p:birke: Chmielno_brzoza.jpg
+p:espe: Populus_tremula_004.jpg
+p:prunus: Amerikaanse_vogelkers_vruchten_(1)_Prunus_serotina.jpg
+p:robinie: Robina9146.JPG
+p:eiche: Quercus_robur_Sturm31.jpg
+p:kiefer: Waldkiefer_-_Pinus_sylvestris_2.jpg
+p:schmiele: Avenella_flexuosa_subsp._flexuosa_sl5.jpg
+p:schilf: Phragmites_australis_sl2.jpg
+p:knaben: Anacamptis_palustris.jpg
+p:enzian: Gentiana_pneumonanthe_korseby.jpeg
+p:moose: Sphagnum_squarrosum_141006.jpg
+p:erle: Schwarzerle_nahe_dem_Aubach_in_Reichshof.jpg
+p:holunder: Sambucus_nigra_004.jpg
+p:weissdorn: Crataegus_monogyna_-_Common_hawthorn.jpg
+p:weide: Grauwe_wilg_(Salix_cinerea).JPG
+p:rose: Rosa_canina_6.JPG
+p:brombeere: Brombeere_0815-23.jpg
+p:farn: Unknown_004.jpg
+p:koenigskerze: Great_Mullein_(Verbascum_thapsus)_-_geograph.org.uk_-_1471894.jpg
+p:natternkopf: Echium_vulgare_helgoland01.jpg
+p:strohblume: Helichrysum_arenarium.jpg
+p:weidenroeschen: Maitohorsma_(Epilobium_angustifolium).JPG
+p:goldrute: Solidago_virgaurea09.jpg
+p:schaumkraut: Cardamine_pratensis_in_Wildbad_07.jpg
+p:moehre: Daucus_carotaA.jpg
+p:totholz: LSG_Scharpenacken-14.10.2015.JPG
+p:grasnelke: Armeria_maritima_(plants).jpg
+p:heidenelke: 0_Dianthus_deltoides_alpinus_-_Yvoire.JPG
+p:sandgloeckchen: JasioneMontana.jpg
+p:glockenblume: Campanula_rotundifolia_W.jpg
+p:labkraut: Galium_verum_01.jpg
+p:flockenblume: Centaurea_jacea_01.JPG
+p:witwenblume: Knautia_arvensis_inflorescence_(top_view)_-_Keila.jpg
+p:johanniskraut: Hypericum_perforatum_Dziurawiec_zwyczajny_2020-07-12_02.jpg
+p:wiesensalbei: Salvia_pratensis_LC0340.jpg
+p:habichtskraut: Hieracium_pilosella_(Mouse-ear).jpg
+p:wolfsmilch: Zypressenwolfsmilch01.jpg
+p:rainfarn: Tanacetum_vulgare_RF.jpg
+p:schafgarbe: Achillea_millefiolium_sp3.JPG
+p:distel: Carduus_nutans_sl1.jpg
+p:margerite: Leucanthemum_vulgare_qtl1.jpg
+p:graslilie: Pajecznica_liliowata_Anthericum_lilago3.jpg
+p:sumpfdotter: 2007-03-27Caltha_palustris01.jpg
+p:lichtnelke: XN_Lychnis_flos_cuculi.jpg
+p:blutweiderich: Lythrum_salicaria_-_Blutweiderich_0507241.jpg
+p:maedesuess: FilipendulaUlmaria.jpg
+p:knabenkraut: Dactylorhiza_majalis_LC0269.jpg
+p:herzblatt: Parnassia_palustris_030905.jpg
+p:sonnentau: Drosera_rotundifolia_130405.jpg
+p:vergissmeinnicht: Myosotis_scorpioides2.jpg
+p:prachtnelke: Dianthus_superbus-01-Kaernten-2008-Thomas_Huntke.jpg
+p:teufelsabbiss: SuccisaPratensis2.jpg
+p:veilchen: Viola_riviniana_LC0018.jpg
+p:schlehe: Schlehdorn_(Prunus_spinosa)_Nationalpark_Donau-Auen_Orth_an_der_Donau_2012_c.jpg
+p:eberesche: Sorbus_aucuparia_on_Y_Garn.jpg
+p:faulbaum: Rhamnus_frangula_03_ies.jpg
+m:triops: Triops_cancriformis_spain_green_03.jpg
+m:branchipus: Branchipus-schaefferi.jpg
+m:wasserfloh: Daphnia_spec.jpg
+m:huepferling: Freshwater_copepod.jpg
+m:dauerei: Triops_Cancriformis_eier2.jpg
+m:ameisenloewe: Antlion_larva_20110508_183604_4984_stack3.jpg
+m:ameise: Lasius_niger_03.JPG
+m:roehrenspinne: Eresus_kollari_male_Kéleshalom,_Hungary.jpg
+m:baertierchen: SEM_image_of_Milnesium_tardigradum_in_active_state_-_journal.pone.0045682.g001-2.png
+m:raedertierchen: Keratella_cochlearis.jpg
+m:fadenwurm: Adult_Caenorhabditis_elegans.jpg
+m:hornmilbe: Phthiracarid.jpg
+m:dungkaefer: Aphodius_fimetarius_-_inat_44960459.jpg
+m:dungfliege: Scatophaga.stercoraria.6983.jpg
+m:pillenwerfer: Pilobolus_sporangia.jpg
+m:springschwanz: Isotomurus_palustris.jpg
+m:kellerassel: Porcellio_scaber_180421322.jpg
+m:pseudoskorpion: CheliferCancroides2.jpg
+m:schleimpilz: Fuligo_septica_-_Gelbe_Lohblüte_-_Hexenbutter_-_01.jpg
+m:pantoffeltierchen: Paramecium_caudatum_(Light_Microscope).jpg
+m:kugelalge: Mikrofoto.de-volvox-8.jpg
+m:glockentierchen: Mikrofoto.de-Glockentierchen-1.jpg
+m:kieselalge: Diatoms_through_the_microscope.jpg
+`.trim().split('\n').map(z=>{const i=z.indexOf(': ');return[z.slice(0,i),z.slice(i+2)]}));
+let BLQ=null;const BLM={},esc_=t=>String(t).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),nurText=h=>new DOMParser().parseFromString(String(h||''),'text/html').body.textContent.replace(/\s+/g,' ').trim(),
+ httpsNur=u=>/^https:\/\//.test(u=String(u||'').replace(/^(http:)?\/\//,'https://'))?u:'';
+const bildQuellen=()=>BLQ||(BLQ=/^http/.test(location.protocol)?fetch(BASIS+'bilder/quellen.json').then(r=>r.ok?r.json():{}).catch(()=>({})):Promise.resolve({}));
+/* Angaben zu einem Bild: Adresse, Größe, Urheber, Lizenz, Dateiseite */
+const bildAngaben=k=>BLM[k]||(BLM[k]=(async()=>{const l=(await bildQuellen())[k];if(l&&l.datei===BILD[k])return{...l,url:BASIS+'bilder/'+l.lokal};
+ const r=await fetch('https://commons.wikimedia.org/w/api.php?'+new URLSearchParams({action:'query',format:'json',formatversion:2,origin:'*',prop:'imageinfo',iiprop:'url|extmetadata',iiurlwidth:500,iiextmetadatafilter:'Artist|LicenseShortName|LicenseUrl|Attribution',titles:'File:'+BILD[k]}));
+ const i=(await r.json()).query.pages[0].imageinfo[0],m=i.extmetadata||{},w=q=>m[q]?m[q].value:'';
+ return{url:i.thumburl,b:i.thumbwidth,h:i.thumbheight,autor:nurText(w('Attribution')||w('Artist')).slice(0,120)||'siehe Dateiseite',lizenz:nurText(w('LicenseShortName'))||'siehe Dateiseite',lizenzlink:httpsNur(w('LicenseUrl')),seite:i.descriptionurl}})().catch(()=>{setTimeout(()=>delete BLM[k],15000);return null}));
+/* Platzhalter für den HTML-Text. Er füllt sich, sobald er in der Seite steht, und verschwindet ohne Netz. */
+function bildBox(k,name){if(!BILD[k]||!/^http/.test(location.protocol))return'';Promise.resolve().then(()=>bildFuellen());return`<figure class="foto" data-foto="${k}" data-name="${esc_(name)}"></figure>`}
+function bildFuellen(){for(const F of document.querySelectorAll('.foto:not([data-da])')){F.dataset.da=1;const k=F.dataset.foto;bildAngaben(k).then(b=>{if(!F.isConnected)return;if(!b||!httpsNur(b.seite))return F.remove();
+ const a=document.createElement('a'),i=new Image(),c=document.createElement('figcaption');a.href=b.seite;a.target='_blank';a.rel='noopener';i.alt='Foto: '+F.dataset.name;if(b.b){i.width=b.b;i.height=b.h}i.decoding='async';i.onload=()=>F.classList.add('da');i.onerror=()=>F.remove();i.src=b.url;a.append(i);
+ c.innerHTML=`Foto: ${esc_(b.autor)}, ${b.lizenzlink?`<a href="${esc_(b.lizenzlink)}" target="_blank" rel="noopener">${esc_(b.lizenz)}</a>`:esc_(b.lizenz)}, <a href="${esc_(b.seite)}" target="_blank" rel="noopener">Wikimedia Commons</a>`;F.append(a,c)})}}
 /* ===== Zeit ===== */
 const DIM=[31,28,31,30,31,30,31,31,30,31,30,31],UN=[['Min','Minute',1/43776],['Std','Stunde',1/729.6],['Tag','Tag',1/30.4],['Wo','Woche',7/30.4],['Mon','Monat',1],['Jahr','Jahr',12]],HU=[1,5,10],TM=[1,2,5,10,15,18,20,19,15,10,5,2];
 let ZT=null,rest=null;const gm=()=>ZT?ZT.m:(G?G.m:7),clk=()=>{if(ZT)return{d:ZT.d,h:ZT.h};const n=DIM[G.m],x=clamp(acc,0,.99999)*n;return{d:Math.floor(x)+1,h:(x%1)*24}};
@@ -2267,7 +2480,7 @@ function mikroAuf(k,erst){if(mik.an)return;const o=MO[k],jm=gm(),ruht=Object.key
  const wiki=t=>`<a href="https://${t.startsWith('en:')?'en':'de'}.wikipedia.org/wiki/${encodeURIComponent(t.replace(/^en:/,'').replace(/ /g,'_'))}" target="_blank" rel="noopener">Wikipedia${t.startsWith('en:')?' (englisch)':''}</a>`;
  const karte=()=>{const n=alle.filter(v=>mikG[v]).length,T=wahl&&MT[wahl],D=ding&&MU[ding];kl.textContent=`etwa ${nf(Math.round(o[2]*ZL[zi]/5))}-fach vergrößert. ${n} von ${alle.length} entdeckt`;
   ml.innerHTML=(n<alle.length?'<button data-s class="on">Suchen</button>':'')+alle.map(v=>`<button data-n="${v}" class="${wahl===v?'on':''}" ${mikG[v]?'':'aria-label="Unbekanntes Lebewesen suchen"'}>${mikG[v]?MT[v][0]:'?'}</button>`).join('')+(ruht?`<button data-m>${m===jm?'Sommer zeigen':'Jetzt zeigen ('+MON[jm]+')'}</button>`:'');
-  mc.innerHTML=T?`<b>${T[0]}</b> <i class="mu">${T[1]}</i> <small>${T[2]}</small><p>${T[3]}${inM(jm,T[5])?'':' <span class="mu">Im '+MON[jm]+' ruht es.</span>'}</p>${wiki(T[4])}${wahl==='triops'?' <button class="tl" data-t="t:triops">Steckbrief</button>':''}`:D?`<b>${D[0]}</b> <small>gehört zur Umgebung</small><p>${D[1]}</p>${wiki(D[2])}`:sag?`<p><b>${sag}</b></p>`:`<p>${o[3]}</p><small class="mu">Tippe an, was du siehst, oder auf „Suchen“.${ruht?m===jm?` Im ${MON[jm]} ${da.length?'ruhen einige Bewohner':'ruht hier alles'}.`:` Gezeigt wird der August. Im ${MON[jm]} ${alle.some(n=>inM(jm,MT[n][5]))?'ruhen einige Bewohner':'ruht hier alles'}.`:''}</small>`;mc.parentNode.scrollTop=0};
+  mc.innerHTML=T?`${bildBox('m:'+wahl,T[0])}<b>${T[0]}</b> <i class="mu">${T[1]}</i> <small>${T[2]}</small><p>${T[3]}${inM(jm,T[5])?'':' <span class="mu">Im '+MON[jm]+' ruht es.</span>'}</p>${wiki(T[4])}${wahl==='triops'?' <button class="tl" data-t="t:triops">Steckbrief</button>':''}`:D?`<b>${D[0]}</b> <small>gehört zur Umgebung</small><p>${D[1]}</p>${wiki(D[2])}`:sag?`<p><b>${sag}</b></p>`:`<p>${o[3]}</p><small class="mu">Tippe an, was du siehst, oder auf „Suchen“.${ruht?m===jm?` Im ${MON[jm]} ${da.length?'ruhen einige Bewohner':'ruht hier alles'}.`:` Gezeigt wird der August. Im ${MON[jm]} ${alle.some(n=>inM(jm,MT[n][5]))?'ruhen einige Bewohner':'ruht hier alles'}.`:''}</small>`;mc.parentNode.scrollTop=0};
  /* Was liegt unter dem Finger? Im Glas vergrößert, daneben in echter Größe */
  const imGlas=(px,py)=>Math.hypot(px/U-lx_,py/U-ly_)<Rl()/U*1.02;
  const treffer=(px,py)=>{const g=imGlas(px,py),z=g?ZL[zi]:1,X=g?lx_+(px/U-lx_)/z:px/U,Y=g?ly_+(py/U-ly_)/z:py/U;let b=null,bs=1e9;for(const a of A){const L=MT[a.k][6]*.5,d=Math.hypot(a.x-X,a.y-(a.sp>0?Math.sin(a.sp/.5*3.14)*.5:0)-Y),e=d-L,t=(g?24:20)/U/z;if(e>t)continue;const s=e<0?d/L+L*.4:3+e/t;if(s<bs){bs=s;b=a}}return{a:b,g,X,Y}};
@@ -2294,7 +2507,7 @@ let lt=0;function loop(now){requestAnimationFrame(loop);if(mik.an){lt=now;return
 resize();overlay(2026,true);menu();if(location.hash==='#verweilen')verweilen();requestAnimationFrame(loop);setInterval(()=>{if(G&&mode==='sim'&&!speed&&!rest&&$('dlg').hidden&&+ui.rate)catchUp()},60000);
 cv.addEventListener('webglcontextlost',e=>{e.preventDefault();save();if(GQ){ui.gq=GQ>1?'hoch':'spar';saveUi();toast('Die Grafik war für dieses Gerät zu groß. Ich starte eine Stufe kleiner neu.',4000);setTimeout(()=>location.reload(),2200)}else toast('Die Grafik wurde vom Gerät angehalten. Bitte neu laden.',8000)});
 
-;window.__t={MAG,VF,wirte,anflug,VTX,sitzplatz,nachbarBaum,lebText,gaesteText,FNK,FK,tKeyVon:()=>tKey,moeglich,GEL,GS,hAlt,NTL,nIdx,KLA_,KB,klRuf,klHoeren,klSchnitt,klOrt,get KLQ(){return KLQ},hAt,sichtbare,finde,lupeBei,gesuchtT,MU,MU_K,umgebung,mikG:()=>mikG,mik,mikroAuf,MO,MT,LUPE,ABST,SEL,SPERR,selt,trennen,zugStart,gaesteFuellen,zt_,KLA,ALLE,FLM,blumeBei,zSd,zAb,imKern,ZF_,iH,zaunBei,zaunBauen,hSeite,get herds(){return herds},syncHerds,proj,antippen,tierKarte,info,hz,tfit,lnd,tW,pW,FPH,gl,cam,iW,wb,FK,fStand,blumeBei,blumBild,PF_:PF,FI,SPX,TI,FA,moeglich,wC,RT,haltung,schreite,will,takte,NDB,WIK,pfl,neuTier,RK,rkSetzen,cls,wetB,cell,W,H,CX,CZ,takt,BM,iG,NB,SK,GQ,FS,schattenK,get N3(){return N3},cam,flyTo,PTS,get G(){return G},step1,adv,verweilen,FA,TI,gast,notiere,hin,freiPt,place,SPX,ALLE,get hit(){return hit},get GA(){return GA},set GA(v){GA=v},get buch(){return buch},berlin,moonAge,get rest(){return rest},get ZT(){return ZT},VO,AU,setClock,ui,get acc(){return acc},set acc(v){acc=v},openTab,applyScene,scene,herds:()=>herds,set hy(v){hy=v;applyScene();head();histTab()},doTrees,iT,moveHerds,RC,RIG,malTier,goUnit,setSpeed,chrome,get GN(){return[rgN,shN]},get PO(){return PO},antippen,pflanzeBei,proj,tb,PF,FMASK,frei,sitzplatz};};
+;window.__t={BILD,bildAngaben,bildBox,MAG,VF,wirte,anflug,VTX,sitzplatz,nachbarBaum,lebText,gaesteText,FNK,FK,tKeyVon:()=>tKey,moeglich,GEL,GS,hAlt,NTL,nIdx,KLA_,KB,klRuf,klHoeren,klSchnitt,klOrt,get KLQ(){return KLQ},hAt,sichtbare,finde,lupeBei,gesuchtT,MU,MU_K,umgebung,mikG:()=>mikG,mik,mikroAuf,MO,MT,LUPE,ABST,SEL,SPERR,selt,trennen,zugStart,gaesteFuellen,zt_,KLA,ALLE,FLM,blumeBei,zSd,zAb,imKern,ZF_,iH,zaunBei,zaunBauen,hSeite,get herds(){return herds},syncHerds,proj,antippen,tierKarte,info,hz,tfit,lnd,tW,pW,FPH,gl,cam,iW,wb,FK,fStand,blumeBei,blumBild,PF_:PF,FI,SPX,TI,FA,moeglich,wC,RT,haltung,schreite,will,takte,NDB,WIK,pfl,neuTier,RK,rkSetzen,cls,wetB,cell,W,H,CX,CZ,takt,BM,iG,NB,SK,GQ,FS,schattenK,get N3(){return N3},cam,flyTo,PTS,get G(){return G},step1,adv,verweilen,FA,TI,gast,notiere,hin,freiPt,place,SPX,ALLE,get hit(){return hit},get GA(){return GA},set GA(v){GA=v},get buch(){return buch},berlin,moonAge,get rest(){return rest},get ZT(){return ZT},VO,AU,setClock,ui,get acc(){return acc},set acc(v){acc=v},openTab,applyScene,scene,herds:()=>herds,set hy(v){hy=v;applyScene();head();histTab()},doTrees,iT,moveHerds,RC,RIG,malTier,goUnit,setSpeed,chrome,get GN(){return[rgN,shN]},get PO(){return PO},antippen,pflanzeBei,proj,tb,PF,FMASK,frei,sitzplatz};};
 /* Dateien neben der Seite: in test/ liegen sie eine Ebene höher */
 const TEST=/\/test\/(index\.html)?$/.test(location.pathname),BASIS=TEST?'../':'';let GEL=null;
 /* Amtliches Gelände vor dem Start laden. Fehlt es oder dauert es zu lange, gilt das alte, geschätzte Relief */

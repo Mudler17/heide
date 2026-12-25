@@ -14,11 +14,12 @@ jobs:
       - run: pip install numpy
       - run: python werkzeuge/gelaende.py
       - run: python werkzeuge/klaenge.py
+      - run: python werkzeuge/bilder.py
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add daten klang
+          git add daten klang bilder
           git diff --cached --quiet && echo "Nichts Neues" && exit 0
-          git commit -m "Amtliches Gelände und Tierstimmen geholt"
+          git commit -m "Amtliches Gelände, Tierstimmen und Fotos geholt"
           git pull --rebase origin "$GITHUB_REF_NAME"
           git push

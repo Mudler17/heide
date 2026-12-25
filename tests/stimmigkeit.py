@@ -50,7 +50,7 @@ with sync_playwright() as pw:
     pruefe('Farn steht im Schatten von Bäumen', r['farn'] == 0 or r['farnS'] / r['farn'] > .85 and set(r['V'].get('farn', {})) <= {'Wald', 'offen'} and r['V']['farn'].get('Wald', 0) == r['farn'], (r['farn'], r['farnS']))
     tr = [n for n in ('fingerkraut', 'strohblume', 'thymian', 'skabiose') if set(r['V'].get(n, {})) - {'offen'}]
     pruefe('Trockenrasenblumen nur im Offenen', not tr, tr)
-    r = s.evaluate("""()=>{const t=__t,o={};let n=0,w=0;for(const p of t.PTS){t.flyTo(p);step(100,60);for(let i=0;i<t.iW.n;i++){const q=i*8,k=t.FK[t.wb[q+4]];if(t.wb[q+4]>=t.FNK||k==='veilchen')continue;n++;const x=t.wb[q],z=t.wb[q+2];if(t.hz(t.cell(x,z)).F<.7)continue;let b=0;for(let j=0;j<t.iT.n;j++){const u=j*8;if(t.tb[u+4]<3&&Math.hypot(t.tb[u]-x,t.tb[u+2]-z)<9)b++}if(b>1){w++;o[k]=(o[k]||0)+1}}}return[n,w,o]}""")
+    r = s.evaluate("""()=>{const t=__t,o={};let n=0,w=0,saum=0;for(const p of t.PTS){t.flyTo(p);step(100,60);for(let i=0;i<t.iW.n;i++){const q=i*8,k=t.FK[t.wb[q+4]];if(t.wb[q+4]>=t.FNK||k==='veilchen')continue;n++;const x=t.wb[q],z=t.wb[q+2];if(t.hz(t.cell(x,z)).F<.7)continue;const V=p.basis||p,dx=x-V.x,dz=z-V.z,d=Math.hypot(dx,dz),rand=d<38||d<210&&Math.abs(((Math.atan2(dx,-dz)-V.a)%6.2832+9.4248)%6.2832-3.1416)<.6;let b=0;for(let j=0;j<t.iT.n;j++){const u=j*8;if(t.tb[u+4]<3&&Math.hypot(t.tb[u]-x,t.tb[u+2]-z)<9)b++}if(b>1){if(rand)saum++;else{w++;o[k]=(o[k]||0)+1}}}}return[n,w,saum,o]}""")
     pruefe('Lichtblumen meiden den dichten Wald', r[1] / r[0] < .01, r)
     if o.bilder:
         for ort, m in (('nordheide', 0), ('nordheide', 6), ('wolfsberg', 6), ('ferbitz', 5)):

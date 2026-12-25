@@ -16,3 +16,4 @@ jobs:
       - run: python werkzeuge/bauen.py --pruefe
       - run: pip install playwright && playwright install --with-deps chromium
       - run: python tests/pruefen.py
+      - run: python tests/verhalten.py --lang 20

@@ -92,14 +92,6 @@ function will(a,k,x,z,r,ruh,mo,ex=1){const W=WIL[k]||WIL.hirsch,q=Math.random(),
  if(q<(s+=W[2]*(ruh?2:1))){a.st=3;a.T=40+R*120;return}
  if(q<(s+=W[3])){a.st=1;a.T=k==='reh'||k==='hirsch'?3+R*6:2+R*4;return}
  a.st=0;a.T=k==='reh'?3+R*6:k==='eichhoernchen'?3+R*7:k==='hermelin'?1+R*2:6+R*14}
-/* Eichhörnchen: huscht flach zwischen den Stämmen, sitzt zum Fressen, flieht den Stamm hinauf */
-function hoernchen(g,a,s,dt,f){const b=g.st,rs=([.034,.017,.02][b.t]||.03)*b.s*b.as,r=RK.r;
- if(a.kl){const K=a.kl;a.t+=dt;K.T-=dt;if(K.T<0){K.go=!K.go;K.T=K.go?.35+Math.random()*.8:f?.2:.8+Math.random()*3;if(K.go&&!f){if(K.h>K.mx)K.d=-1;else if(Math.random()<.2)K.d=-K.d}}if(f)K.d=1;const vt=K.go&&!calm?(f?2.4:1.3):0;takte(a,s,f?2:0,vt,dt,1);K.h=Math.min(K.h+a.vs*dt*K.d,K.mx+(f?b.s*.25:.3));a.gr=0;a.li=0;a.auf=0;
-  if(K.h<.12&&K.d<0&&!f){a.kl=null;a.kipp=0;a.x=b.x+r[0]*K.s*(rs+.25);a.z=b.z+r[2]*K.s*(rs+.25);a.vs=0;a.h=Math.atan2(r[0]*K.s,-r[2]*K.s);ziel(a,g.x0,g.z0,3);return}
-  const e=RK.e,dx=e[0]-b.x,dz=e[2]-b.z,l=Math.hypot(dx,dz)||1;const m=stammOrt(b,K.h);a.x=m[0]+r[0]*K.s*m[2]*.92+dx/l*(m[2]*.4+.03);a.z=m[1]+r[2]*K.s*m[2]*.92+dz/l*(m[2]*.4+.03);a.ky=hAt(b.x,b.z)+K.h;a.w=K.d>0?-K.s:K.s;a.c=1;a.kipp=-K.s*1.5708;return}
- if(f&&!a.zs){a.zs=1;a.auf=0;a.st=2;a.T=30;a.run=1}if(a.zs){a.tx=b.x;a.tz=b.z}
- if(a.zs&&Math.hypot(a.x-b.x,a.z-b.z)<rs+.35){a.zs=0;a.run=0;a.st=0;a.kl={h:.15,d:1,go:1,T:.7,s:(a.x-b.x)*r[0]+(a.z-b.z)*r[2]<0?-1:1,mx:Math.min(b.s*.4,3+Math.random()*3)};return}
- schreite(a,s,dt,1,a=>{if(!calm&&Math.random()<.12){a.zs=1;a.st=2;a.T=30;a.tx=b.x;a.tz=b.z}else will(a,'eichhoernchen',g.x0,g.z0,3.4,0,0)})}
 const FELL={wisent:s=>[.9+(s-.5)*.34,.95+(s-.5)*.3,1.02+(s-.5)*.26],pferd:s=>[.92+s*.18,.92+s*.15,.9+s*.12],hirsch:s=>[.86+s*.26,.88+s*.2,.9+s*.16],schaf:s=>s<.1?[.42,.36,.31]:s<.2?[.68,.64,.6]:[.9+s*.12,.9+s*.11,.9+s*.08],wolf:s=>s<.3?[.78,.76,.76]:s<.65?[1.06,.98,.86]:[.95,.93,.92],galloway:s=>s<.55?[1,1,1]:s<.8?[2.3,1.45,.95]:[2.5,2.35,2.05],konik:s=>[.74+s*.1,.84+s*.08,1.02+s*.06]},HELL=s=>[.9+s*.2,.9+s*.18,.9+s*.16];
 /* Alter, Geschlecht und Farbe aus fester Zufallszahl */
 function gestalt(a,k,i,sd){const u=h2(i,sd+8),q=h2(i+3,sd+21);a.fell=(FELL[k]||HELL)(q);a.sc=.92+.16*h2(i,sd+9);const jung=u<.17&&k!=='wolf'&&!/kranich|fuchs|hase|eichh|igel|otter|biber|dachs|wasch|kanin|herm/.test(k);if(jung){a.sc*=k==='sau'?.4:.58+.12*q;if(k==='wisent')a.fell=[1.12,1.08,1]}a.jung=jung;a.kv=h2(i+7,sd+31);return a}

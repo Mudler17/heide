@@ -7,7 +7,7 @@ import argparse, functools, http.server, io, json, math, pathlib, struct, sys, t
 from playwright.sync_api import sync_playwright
 W = pathlib.Path(__file__).resolve().parent.parent
 p = argparse.ArgumentParser(); p.add_argument('--daten'); p.add_argument('--bilder'); p.add_argument('--stufe', default='spar')
-p.add_argument('--breite', type=int, default=412); p.add_argument('--hoehe', type=int, default=860); p.add_argument('--ohne-netz', action='store_true'); o = p.parse_args()
+p.add_argument('--breite', type=int, default=412); p.add_argument('--hoehe', type=int, default=860); p.add_argument('--ohne-netz', action='store_true'); p.add_argument('--live', action='store_true', help='prüft index.html statt test/index.html'); o = p.parse_args()
 class Dienst(http.server.SimpleHTTPRequestHandler):
     def translate_path(self, w):
         if o.daten and w.startswith('/daten/'): return str(pathlib.Path(o.daten) / w.split('?')[0][7:])
@@ -26,7 +26,7 @@ def pruefe(name, gut, info=''):
 with sync_playwright() as pw:
     b = pw.chromium.launch(args=['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist', '--autoplay-policy=no-user-gesture-required'])
     s = b.new_page(viewport={'width': o.breite, 'height': o.hoehe}); s.set_default_timeout(180000); konsole = []
-    s.on('pageerror', lambda e: konsole.append(str(e)[:300])); s.on('console', lambda m: konsole.append(m.text[:300]) if m.type == 'error' and 'Failed to load resource' not in m.text else None)
+    s.on('pageerror', lambda e: konsole.append(str(e.stack or e)[:500])); s.on('console', lambda m: konsole.append(m.text[:300]) if m.type == 'error' and 'Failed to load resource' not in m.text else None)
     s.route('https://upload.wikimedia.org/**', lambda r: r.abort() if o.ohne_netz else r.fulfill(body=ton(), headers={'Content-Type': 'audio/wav', 'Access-Control-Allow-Origin': '*'}))
     # Wikimedia Commons wird nachgestellt: ein Bild, ein Urheber mit HTML, eine Lizenz
     from urllib.parse import urlparse, parse_qs
@@ -38,7 +38,7 @@ with sync_playwright() as pw:
     s.route('https://upload.wikimedia.org/bild.svg', lambda r: r.fulfill(body='<svg xmlns="http://www.w3.org/2000/svg" width="500" height="333"><rect width="500" height="333" fill="#486"/></svg>', headers={'Content-Type': 'image/svg+xml'}))
     s.add_init_script("localStorage.getItem('heide.ui')||localStorage.setItem('heide.ui',JSON.stringify({gq:'%s',unit:0,mult:1,uv:1,hint:1,th:1,rh:1}))" % o.stufe +
       """;window.__q=[];window.__T=1000;window.requestAnimationFrame=f=>{window.__q.push(f);return 1};performance.now=()=>window.__T;const gp=WebGL2RenderingContext.prototype;for(const k of['drawElements','drawArrays','drawArraysInstanced','drawElementsInstanced','blitFramebuffer']){const a=gp[k];gp[k]=function(...q){window.__z=(window.__z||0)+(k==='drawElements'?q[1]/3:0);if(!window.__skip)return a.apply(this,q)}}window.step=(ms,n=1,malen=0)=>{for(let i=0;i<n;i++){window.__skip=!(malen&&i===n-1);window.__T+=ms;const q=window.__q;window.__q=[];q.forEach(f=>f(window.__T))}}""")
-    s.goto(f'http://127.0.0.1:{srv.server_port}/test/'); t0=time.time(); s.wait_for_function('window.__t', timeout=120000, polling=250)
+    s.goto(f'http://127.0.0.1:{srv.server_port}/' + ('' if o.live else 'test/')); t0=time.time(); s.wait_for_function('window.__t', timeout=120000, polling=250)
     print('Startzeit', round(time.time()-t0,1), 's')
     def bild(n):
         if o.bilder: s.evaluate('__t.applyScene();step(40,2);__t.applyScene();step(40,1,1)'); s.screenshot(path=f'{o.bilder}/{n}.png')
@@ -63,6 +63,11 @@ with sync_playwright() as pw:
     s.evaluate("__t.info('klang')"); pruefe('Klangquellen genannt', s.evaluate("document.querySelectorAll('#dlg [data-ruf]').length") == 12); bild('quellen')
     s.evaluate("__t.info('t:kauz')"); pruefe('Stimme im Artenlexikon', s.evaluate("!!document.querySelector('#dlg [data-ruf=kauz]')")); bild('kauz')
     s.evaluate("document.querySelector('#iX').click();step(40,2)"); bild('verweilen')
+    s.evaluate("const x=document.querySelector('#iX');x&&x.click();if(__t.rest)document.querySelector('#rB').click()"); s.wait_for_function('!__t.rest', polling=250)
+    R = s.evaluate("""()=>{const q=x=>document.querySelector(x),o={},alle=m=>{for(const k of[...document.querySelectorAll('#tabs button')].map(b=>b.dataset.k)){const b=q('#tabs [data-k='+k+']');if(!b.classList.contains('on'))b.click();o[m+k]=q('#sheet').innerHTML}};q('#iX')&&q('#iX').click();q('#bHome').click();q('#m1').click();alle('g:');q('#bHome').click();q('#m3').click();q('#dlg #go').click();alle('s:');return Object.fromEntries(Object.entries(o).map(([k,h])=>[k,[h.length,h.slice(0,3000).replace(/<[^>]+>/g,' ').trim().slice(0,30),/nicht anzeigen|undefined|NaN/.test(h.replace(/<[^>]+>/g,' '))]]))}""")
+    pruefe('alle Menüseiten zeigen ihren eigenen Inhalt', len(R) == 17 and all(v[0] > 200 and not v[2] for v in R.values()) and len({(k[0], v[1]) for k, v in R.items()}) == 17 and 'Vom Bruch' in R['s:pflanzen'][1], {k: v for k, v in R.items() if v[2] or v[0] < 200})
+    pruefe('keine leeren Namensschilder', s.evaluate("(()=>{const p=__t.PTS[2];__t.flyTo(p);step(100,40);return![...document.querySelectorAll('.tn')].some(e=>e.style.display!=='none'&&!e.textContent)})()"))
+    bild('menue')
     fehlt = s.evaluate("[...Object.keys(__t.TI).map(k=>'t:'+k),...Object.keys(__t.PF).map(k=>'p:'+k),...Object.keys(__t.MT).map(k=>'m:'+k)].filter(k=>!__t.BILD[k])")
     pruefe('jede Art hat ein Foto', not fehlt, fehlt)
     for k in ('t:star', 'p:natternkopf'):

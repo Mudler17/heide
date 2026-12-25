@@ -9,6 +9,8 @@ Läuft auf https://heide.ki-kernel.de, die Testfassung auf https://heide.ki-kern
 | `daten/` | Gelände in 5-Meter-Schritten (entsteht durch den Ablauf „Gelände und Klänge holen“) |
 | `klang/` | Quellen und Lizenzen der Tierstimmen |
 | `bilder/` | Fotos von Wikimedia Commons, vom Ablauf „Gelände und Klänge holen“ geladen. Fehlen sie, lädt die App sie direkt von Commons. Übersicht: `BILDER.md` |
+
+Im Startmenü lässt sich zwischen Haupt- und Testfassung wechseln. „App auf diesem Gerät prüfen“ testet Grafik, Tempo, Menüs, Fotos, Stimmen, Gelände und Speicher.
 | `tests/` | automatische Prüfung im Browser |
 | `test/index.html` | gebaute Testfassung |
 | `index.html` | gebaute Seite, die alle sehen |

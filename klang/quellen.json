@@ -1,0 +1,110 @@
+{
+ "lerche": {
+  "name": "Heidelerche",
+  "autor": "British Library",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+  "seite": "https://commons.wikimedia.org/wiki/File:Woodlark_%28Lullula_arborea%29_%28W1CDR0001500_BD8%29.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/da/Woodlark_%28Lullula_arborea%29_%28W1CDR0001500_BD8%29.ogg/Woodlark_%28Lullula_arborea%29_%28W1CDR0001500_BD8%29.ogg.mp3",
+  "laut": 0.5
+ },
+ "nachtschwalbe": {
+  "name": "Ziegenmelker",
+  "autor": "British Library",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+  "seite": "https://commons.wikimedia.org/wiki/File:European_Nightjar_%28Caprimulgus_europaeus%29_%28W1CDR0001526_BD23%29.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/70/European_Nightjar_%28Caprimulgus_europaeus%29_%28W1CDR0001526_BD23%29.ogg/European_Nightjar_%28Caprimulgus_europaeus%29_%28W1CDR0001526_BD23%29.ogg.mp3",
+  "laut": 0.5
+ },
+ "kauz": {
+  "name": "Waldkauz",
+  "autor": "Aubrey John Williams, British Library",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+  "seite": "https://commons.wikimedia.org/wiki/File:Tawny_Owl_%28Strix_aluco%29_%28W1CDR0001519_BD8%29.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/91/Tawny_Owl_%28Strix_aluco%29_%28W1CDR0001519_BD8%29.ogg/Tawny_Owl_%28Strix_aluco%29_%28W1CDR0001519_BD8%29.ogg.mp3",
+  "laut": 0.6
+ },
+ "kuckuck": {
+  "name": "Kuckuck",
+  "autor": "Aubrey John Williams, British Library",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+  "seite": "https://commons.wikimedia.org/wiki/File:Common_Cuckoo_%28Cuculus_canorus%29_%28W1CDR0001463_BD1%29.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a4/Common_Cuckoo_%28Cuculus_canorus%29_%28W1CDR0001463_BD1%29.ogg/Common_Cuckoo_%28Cuculus_canorus%29_%28W1CDR0001463_BD1%29.ogg.mp3",
+  "laut": 0.5
+ },
+ "rabe": {
+  "name": "Kolkrabe",
+  "autor": "Lawrence Shove, British Library",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+  "seite": "https://commons.wikimedia.org/wiki/File:Common_Raven_%28Corvus_corax%29_%28W1CDR0001449_BD6%29.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/16/Common_Raven_%28Corvus_corax%29_%28W1CDR0001449_BD6%29.ogg/Common_Raven_%28Corvus_corax%29_%28W1CDR0001449_BD6%29.ogg.mp3",
+  "laut": 0.6
+ },
+ "hirsch": {
+  "name": "Rothirsch",
+  "autor": "British Library",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+  "seite": "https://commons.wikimedia.org/wiki/File:Red_Deer_%28Cervus_elaphus%29_%28W1CDR0001424_BD3%29.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/9b/Red_Deer_%28Cervus_elaphus%29_%28W1CDR0001424_BD3%29.ogg/Red_Deer_%28Cervus_elaphus%29_%28W1CDR0001424_BD3%29.ogg.mp3",
+  "laut": 0.8
+ },
+ "kranich": {
+  "name": "Kranich",
+  "autor": "Wikimalte",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+  "seite": "https://commons.wikimedia.org/wiki/File:Grus_grus_hunneberget.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c4/Grus_grus_hunneberget.ogg/Grus_grus_hunneberget.ogg.mp3",
+  "laut": 0.7
+ },
+ "grille": {
+  "name": "Feldgrille",
+  "autor": "Baudewijn Odé",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+  "seite": "https://commons.wikimedia.org/wiki/File:Gryllus_campestris_-_sound.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/9c/Gryllus_campestris_-_sound.ogg/Gryllus_campestris_-_sound.ogg.mp3",
+  "laut": 0.22
+ },
+ "frosch": {
+  "name": "Seefrosch",
+  "autor": "Llivermore",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+  "seite": "https://commons.wikimedia.org/wiki/File:Marsh_frog_%28Pelophylax_ridibundus%29_call.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/59/Marsh_frog_%28Pelophylax_ridibundus%29_call.ogg/Marsh_frog_%28Pelophylax_ridibundus%29_call.ogg.mp3",
+  "laut": 0.45
+ },
+ "meise": {
+  "name": "Kohlmeise",
+  "autor": "Vladimir Yu. Arkhipov",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0/deed.de",
+  "seite": "https://commons.wikimedia.org/wiki/File:Parus_major_song.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/eb/Parus_major_song.ogg/Parus_major_song.ogg.mp3",
+  "laut": 0.45
+ },
+ "specht": {
+  "name": "Buntspecht (Trommeln)",
+  "autor": "T. Voekler",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0/deed.de",
+  "seite": "https://commons.wikimedia.org/wiki/File:Great_Spotted_Woodpecker_drum.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/40/Great_Spotted_Woodpecker_drum.ogg/Great_Spotted_Woodpecker_drum.ogg.mp3",
+  "laut": 0.6
+ },
+ "gans": {
+  "name": "Graugans",
+  "autor": "Joost van Bruggen",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+  "seite": "https://commons.wikimedia.org/wiki/File:Anser_anser_-_Greylag_Goose_XC436358.mp3",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Anser_anser_-_Greylag_Goose_XC436358.mp3",
+  "laut": 0.5
+ }
+}

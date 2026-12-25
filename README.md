@@ -1,1 +1,22 @@
-# heide
+# Döberitzer Heide Simulation
+
+Läuft auf https://heide.ki-kernel.de, die Testfassung auf https://heide.ki-kernel.de/test/
+
+| Ordner | Inhalt |
+| --- | --- |
+| `quelle/` | der eigentliche Quelltext: Seite, Stil und JavaScript in Teilen |
+| `werkzeuge/` | `bauen.py` setzt die Seite zusammen, `gelaende.py` und `klaenge.py` holen Daten |
+| `daten/` | Gelände in 5-Meter-Schritten (entsteht durch den Ablauf „Gelände und Klänge holen“) |
+| `klang/` | Quellen und Lizenzen der Tierstimmen |
+| `tests/` | automatische Prüfung im Browser |
+| `test/index.html` | gebaute Testfassung |
+| `index.html` | gebaute Seite, die alle sehen |
+
+`index.html` und `test/index.html` nicht von Hand ändern, sondern `quelle/` ändern und bauen:
+
+    python3 werkzeuge/bauen.py          # Testfassung
+    python3 werkzeuge/bauen.py --live   # echte Seite
+
+Gelände: © GeoBasis-DE/LGB, dl-de/by-2-0 (Daten verändert).
+Tierstimmen: Wikimedia Commons, CC BY-SA, einzeln genannt in `klang/quellen.json`.
+Karte: © OpenStreetMap-Mitwirkende (ODbL).

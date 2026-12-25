@@ -14,7 +14,7 @@ t:wiedehopf: Upupa_in_posa.jpg
 t:kranich: Common_crane_grus_grus.jpg
 t:seeadler: White-tailed-eagle.jpg
 t:ziegenmelker: Şivanxapînok.jpg
-t:heidelerche: Lullula_arborea.jpg
+t:heidelerche: Lullula_arborea_(Ján_Svetlík).jpg
 t:neuntoeter: Red-backed_shrike.jpg
 t:raubwuerger: Lanius_excubitor_1_(Marek_Szczepanek).jpg
 t:steinschmaetzer: Steinschmaetzer_Northern_wheatear_male.jpg
@@ -37,7 +37,7 @@ t:reh: Chevreuil(brocard)-HAYE_sylvain.jpg
 t:sau: Wildsau_im_wilderlebnispark_daun.jpg
 t:fuchs: Vulpes_vulpes_1_(Martin_Mecnarowski).jpg
 t:hase: Lepus_EM115247_(27783674376).jpg
-t:rabe: Corvus_corax_clarionensis,_Point_Reyes_National_Seashore.jpg
+t:rabe: Wildpark_Eekholt_(01)_(19635856383).jpg
 t:specht: Большая_пёстрая_дятлиха,_Усынинская_поляна.jpg
 t:haeher: Eichelhäher_im_Gebüsch.jpg
 t:meise: Parus_major_Luc_Viatour.jpg
@@ -120,7 +120,7 @@ p:birke: Chmielno_brzoza.jpg
 p:espe: Populus_tremula_004.jpg
 p:prunus: Amerikaanse_vogelkers_vruchten_(1)_Prunus_serotina.jpg
 p:robinie: Robina9146.JPG
-p:eiche: Quercus_robur_Sturm31.jpg
+p:eiche: Stieleiche_Quercus_robur_Tegelbergstraße_33_Muenchen-1.jpg
 p:kiefer: Waldkiefer_-_Pinus_sylvestris_2.jpg
 p:schmiele: Avenella_flexuosa_subsp._flexuosa_sl5.jpg
 p:schilf: Phragmites_australis_sl2.jpg
@@ -186,7 +186,7 @@ m:fadenwurm: Adult_Caenorhabditis_elegans.jpg
 m:hornmilbe: Phthiracarid.jpg
 m:dungkaefer: Aphodius_fimetarius_-_inat_44960459.jpg
 m:dungfliege: Scatophaga.stercoraria.6983.jpg
-m:pillenwerfer: Pilobolus_sporangia.jpg
+m:pillenwerfer: Pilobolus_sporangia_in_close_view.jpg
 m:springschwanz: Isotomurus_palustris.jpg
 m:kellerassel: Porcellio_scaber_180421322.jpg
 m:pseudoskorpion: CheliferCancroides2.jpg

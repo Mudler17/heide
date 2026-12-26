@@ -20,4 +20,5 @@ jobs:
       - run: python tests/stimmigkeit.py
       - run: python tests/dichte_ton.py
       - run: python tests/wetter_spuren.py
+      - run: python tests/zeitfenster.py
       - run: python tests/pruefen.py --live

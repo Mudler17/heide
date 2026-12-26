@@ -1,0 +1,57 @@
+/* ===== Zeitfenster: derselbe Blick in zwei Jahren, dazwischen ein Schieber ===== */
+const ZJ=[[1750,'Bauernland','Felder, Weiden, Wald und Heide rund um die Dörfer Döberitz und Ferbitz. 1753 übt Friedrich II. hier mit 44.000 Mann.','ig'],
+[1900,'Kahlschlag','Seit 1895 gehört das Land dem Militär. Döberitz ist geräumt, etwa drei Viertel des Waldes auf dem Platz sind gefällt.','dc'],
+[1940,'Übungsplatz','Seit 1937 ist auch Ferbitz verschwunden. Der Platz misst nun rund 5.000 Hektar.','lex'],
+[1985,'Sowjetische Armee','Panzer halten den Sand offen. In den ruhigeren Ecken wachsen Eichen und Birken auf.','ig'],
+[2005,'Stille','Seit 1992 fährt hier kein Panzer mehr. Birken, Espen und Ginster holen sich die Flächen zurück.','leit'],
+[2026,'Wilde Weide','Wisente, Wildpferde und Hirsche halten die Kernzone offen, außen helfen Weidetiere und Pflege.','nit']];
+const zf={an:0,l:1750,r:2026,x:.5,B:{},bau:0,lauf:0};
+/* Häuser von Ferbitz: Lage, Zahl und Gestalt sind sinnbildlich, ein Dorfplan liegt der App nicht zugrunde */
+const iV={v:gl.createVertexArray(),b:gl.createBuffer(),n:0,k:'',H:[]};gl.bindVertexArray(iV.v);gl.bindBuffer(gl.ARRAY_BUFFER,iV.b);[[0,3,0],[1,3,12],[2,4,24]].forEach(([l,n,o])=>{gl.enableVertexAttribArray(l);gl.vertexAttribPointer(l,n,gl.FLOAT,false,40,o)});gl.bindVertexArray(null);
+const dorfDa=()=>mode==='hist'&&hy<1937;
+function dorfBauen(){const alt=hy<1850,k=alt?'a':'n';if(iV.k===k)return;iV.k=k;iV.H=[];const O=[],p=PTS.find(q=>q.k==='ferbitz'),fx=Math.sin(p.a),fz=-Math.cos(p.a),rx=Math.cos(p.a),rz=Math.sin(p.a);
+ const eck=(P,c)=>{const a=P[1].map((v,i)=>v-P[0][i]),b=P[2].map((v,i)=>v-P[0][i]);let n=cross(a,b);const l=Math.hypot(...n)||1;n=n.map(v=>v/l);for(let i=1;i+1<P.length;i++)for(const q of[P[0],P[i],P[i+1]])O.push(...q,...n,...c,1)};
+ let z=0;for(let d=62;d<250&&iV.H.length<9;d+=27)for(const s of[-1,1]){if(iV.H.length>8)break;const r=j=>h2(++z,j+611),D=d+r(1)*9,S=s*(17+r(2)*8)+(d-62)*.10,x=p.x+fx*D+rx*S,q=p.z+fz*D+rz*S;if(wetB[cell(x,q)]>.55)continue;
+  const b=3.2+r(3)*.8,l=5.5+r(4)*3,h=2.5+r(5)*.3,g=h+b*(alt?1.15:.95),dr=r(6)*.24-.12+(s>0?3.1416:0),c=Math.cos(p.a+dr),t=Math.sin(p.a+dr);let y=1e9;const W=(u,v)=>[x+c*u-t*v,q+t*u+c*v];for(const [u,v] of[[-b,-l],[b,-l],[-b,l],[b,l]]){const e=W(u,v);y=Math.min(y,hAt(e[0],e[1]))}const V=(u,h_,v)=>{const e=W(u,v);return[e[0],y+h_,e[1]]};
+  const wand=alt?[.86,.80,.68]:r(7)>.5?[.62,.33,.24]:[.84,.79,.70],holz=[.25,.17,.11],dach=alt?[.55,.47,.31]:[.55,.25,.17],dach2=dach.map(v=>v*.88);
+  eck([V(-b,-.3,-l),V(b,-.3,-l),V(b,h,-l),V(0,g,-l),V(-b,h,-l)],wand);eck([V(b,-.3,l),V(-b,-.3,l),V(-b,h,l),V(0,g,l),V(b,h,l)],wand);eck([V(-b,-.3,l),V(-b,-.3,-l),V(-b,h,-l),V(-b,h,l)],wand);eck([V(b,-.3,-l),V(b,-.3,l),V(b,h,l),V(b,h,-l)],wand);
+  const ue=.55,uh=ue*(g-h)/b;eck([V(-b-ue,h-uh,l+.5),V(-b-ue,h-uh,-l-.5),V(0,g+.12,-l-.5),V(0,g+.12,l+.5)],dach);eck([V(b+ue,h-uh,-l-.5),V(b+ue,h-uh,l+.5),V(0,g+.12,l+.5),V(0,g+.12,-l-.5)],dach2);
+  /* Balken, Fenster, Türen, Schornstein */
+  const lat=(u,v0,v1,h0,h1,f)=>eck([V(u,h0,v0),V(u,h0,v1),V(u,h1,v1),V(u,h1,v0)],f),gie=(v,u0,u1,h0,h1,f)=>eck([V(u0,h0,v),V(u1,h0,v),V(u1,h1,v),V(u0,h1,v)],f);
+  for(const e of[-1,1]){const u=e*(b+.03),v=e*(l+.03);if(alt||wand[0]>.7){for(let i=0;i<=5;i++){const m=-l+i*2*l/5;lat(u,m-.09,m+.09,-.2,h,holz)}for(const k_ of[.05,1.25,h-.16])lat(u,-l,l,k_,k_+.16,holz);for(let i=0;i<=4;i++){const m=-b+i*b/2;gie(v,m-.09,m+.09,-.2,h,holz)}for(const k_ of[1.25,h-.08])gie(v,-b,b,k_,k_+.16,holz)}
+   for(const m of[-l*.62,l*.1,l*.62])lat(e*(b+.05),m-.42,m+.42,1.0,1.95,[.13,.15,.17]);gie(e*(l+.05),-b*.55-.4,-b*.55+.4,1.0,1.95,[.13,.15,.17]);gie(e*(l+.05),b*.45-.5,b*.45+.5,-.2,1.9,[.30,.22,.14])}
+  const S0=.38,a=g-.7,e_=g+.75,m=l*.25,sf=[.50,.28,.21];eck([V(-S0,a,m-S0),V(S0,a,m-S0),V(S0,e_,m-S0),V(-S0,e_,m-S0)],sf);eck([V(-S0,a,m+S0),V(S0,a,m+S0),V(S0,e_,m+S0),V(-S0,e_,m+S0)],sf);eck([V(-S0,a,m-S0),V(-S0,a,m+S0),V(-S0,e_,m+S0),V(-S0,e_,m-S0)],sf);eck([V(S0,a,m-S0),V(S0,a,m+S0),V(S0,e_,m+S0),V(S0,e_,m-S0)],sf);eck([V(-S0,e_,m-S0),V(S0,e_,m-S0),V(S0,e_,m+S0),V(-S0,e_,m+S0)],[.12,.1,.09]);
+  iV.H.push([x,q,Math.max(b,l)])}
+ iV.n=O.length/10;gl.bindBuffer(gl.ARRAY_BUFFER,iV.b);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(O),gl.STATIC_DRAW)}
+function dorfMalen(com,e){if(!dorfDa()||cam.mode==='air'&&!fly)return;const p=PTS.find(q=>q.k==='ferbitz');if(Math.hypot(e[0]-p.x,e[2]-p.z)>4000)return;dorfBauen();if(!iV.n)return;gl.useProgram(pY.p);com(pY.u);gl.bindVertexArray(iV.v);gl.disable(gl.SAMPLE_ALPHA_TO_COVERAGE);gl.drawArrays(gl.TRIANGLES,0,iV.n);gl.enable(gl.SAMPLE_ALPHA_TO_COVERAGE);gl.useProgram(pB.p)}
+const dorfHier=()=>dorfDa()&&cam.pt&&cam.pt.k==='ferbitz';
+/* Ein Bild aus einem Jahr: Landschaft umstellen, einmal zeichnen, abfotografieren, alles zurück */
+function zfBild(j){if(zf.B[j])return zf.B[j];const M=mode,Y=hy,Z=ZT,mg=G&&[G.m,G.snow],sp=j==='spiel',vp=cam.vp;zf.bau=1;const T0=performance.now();
+ try{if(sp){G.m=7;G.snow=0}else{mode='hist';hy=j;ZT={y:j,m:7,d:12,h:12}}applyScene(1);if(sp){scene.sun=scene.hr=scene.cl=null;scene.fall='';scene.m=7.35;luft({neb:0,reif:0,gew:0,fern:0,fr:0},0)}
+  scene.cl=.3;tKey='';treeAt=0;iT.n=0;doTrees(1);/* Unten liegt das Textfeld: Horizont so weit anheben, dass die Landschaft frei bleibt */if(cam.mode==='view')cam.vp-=Math.atan((innerWidth<600?.31:.23)*2*Math.tan(cam.fov*Math.PI/360));const a=[rgN,shN,iA.n];rgN=shN=iA.n=0;draw(T0);
+  const s=Math.min(1,Math.sqrt(1.8e6/(cv.width*cv.height))),c=document.createElement('canvas');c.width=Math.round(cv.width*s);c.height=Math.round(cv.height*s);c.getContext('2d').drawImage(cv,0,0,c.width,c.height);[rgN,shN,iA.n]=a;
+  zf.B[j]={c,w:zfWerte(curV),ms:performance.now()-T0}}
+ finally{cam.vp=vp;mode=M;hy=Y;ZT=Z;if(sp){G.m=mg[0];G.snow=mg[1]}applyScene(1);tKey='';treeAt=0;iT.n=0;doTrees(1);zf.bau=0;dirty=1}return zf.B[j]}
+/* Anteile im Umkreis von einem Kilometer, im Luftbild im ganzen Gebiet */
+function zfWerte(v){const r={F:0,S:0,A:0,o:0,n:0},p=cam.mode==='view'&&cam.pt;for(const i of inz){if(p&&Math.hypot((X(i)+.5)*CX-p.x,(Z(i)+.5)*CZ-p.z)>1000)continue;r.n++;r.F+=v.F[i];r.S+=v.S[i];r.A+=v.A[i]}const n=r.n||1,q=x=>Math.round(x/n*100);return{wald:q(r.F),busch:q(r.S),acker:q(r.A),offen:Math.max(0,100-q(r.F)-q(r.S)-q(r.A))}}
+const zfN=j=>j==='spiel'?String(G.y):j===2026?'Heute':String(j),zfT=j=>j==='spiel'?['Dein Spiel',`So sieht deine Heide im Jahr ${G.y} aus.`]:ZJ.find(z=>z[0]===j).slice(1);
+const zfE=document.createElement('div');zfE.id='zf';zfE.hidden=true;zfE.setAttribute('role','dialog');zfE.setAttribute('aria-label','Zeitfenster');document.body.append(zfE);
+function zeitfenster(l,r){if(rest||mode==='start'||fly)return;speed&&setSpeed(0);$('suchW').hidden=true;zf.an=1;zf.B={};zf.x=.5;zf.l=l||1750;zf.r=r||(G&&mode==='sim'&&G.y!==2026?'spiel':2026);
+ zfE.innerHTML=`<div id="zfB"></div><input id="zfR" type="range" min="0" max="1000" value="500" aria-label="Schieber zwischen den beiden Jahren"><div id="zfK" aria-hidden="true"><i></i></div><div class="zo"><b id="zfL"></b><button id="zfZ">Schließen</button><b id="zfM"></b></div><div class="zu"><div id="zfT"></div><div class="zc" id="zfC"></div><div class="zc">${cam.mode==='view'?'<button id="zfA" aria-label="Nach links drehen">‹ Drehen</button>':''}<button id="zfP">Abspielen</button>${cam.mode==='view'?'<button id="zfD" aria-label="Nach rechts drehen">Drehen ›</button>':''}</div></div>`;
+ zfE.hidden=false;const S=$('zfR');S.oninput=()=>{zf.x=S.value/1000;zfX()};$('zfZ').onclick=zfZu;$('zfP').onclick=()=>zf.lauf?zfHalt():zfLauf();if($('zfA')){$('zfA').onclick=()=>zfDreh(-.7);$('zfD').onclick=()=>zfDreh(.7)}
+ zfE.onkeydown=e=>{if(e.key==='Escape'){e.stopPropagation();zfZu()}};zfNeu();$('zfZ').focus({preventScroll:true})}
+function zfZu(){zfHalt(1);zf.an=0;zf.B={};zfE.hidden=true;zfE.innerHTML='';applyScene(1);tKey='';dirty=1;const b=$('vZeit');b&&b.focus({preventScroll:true})}
+function zfDreh(w){zfHalt(1);cam.vy+=w;cam.vz=0;zf.B={};zfNeu()}
+/* Erst die Meldung zeigen, dann rechnen */
+let zfW=0;function zfNeu(){const w=++zfW;zfChips();const L=[zf.l,zf.r].filter(j=>!zf.B[j]);if(L.length)$('zfT').innerHTML='<p>Zeichnet die Landschaft …</p>';requestAnimationFrame(()=>setTimeout(()=>{if(w!==zfW||!zf.an)return;zfBild(zf.l);zfBild(zf.r);zfZeig()},30))}
+function zfZeig(){const B=$('zfB');B.replaceChildren(zf.B[zf.r].c,zf.B[zf.l].c);for(const c of B.children){c.style.opacity=1;c.style.transition='none';c.style.clipPath='none'}$('zfL').textContent=zfN(zf.l);$('zfM').textContent=zfN(zf.r);$('zfL').hidden=$('zfM').hidden=$('zfK').hidden=$('zfR').hidden=false;zfX();zfText([zf.l,zf.r])}
+function zfX(){const o=$('zfB').children[1];if(o)o.style.clipPath=`inset(0 ${(100-zf.x*100).toFixed(2)}% 0 0)`;$('zfK').style.left=zf.x*100+'%';$('zfR').setAttribute('aria-valuetext',`${Math.round(zf.x*100)} Prozent ${zfN(zf.l)}`)}
+const zfZl=w=>`Wald ${w.wald} %, Gebüsch ${w.busch} %, ${w.acker>1?`Äcker ${w.acker} %, `:''}offen ${w.offen} %`;
+function zfText(L){const f=L.includes('spiel')?0:1,hf=cam.mode==='view'&&cam.pt.k==='ferbitz'&&L.some(j=>j<1937);$('zfT').innerHTML=`<div class="zt">${L.map(j=>{const t=zfT(j);return`<div><b>${zfN(j)}: ${t[0]}</b><p>${t[1]}${t[2]?` <a href="${SRC[t[2]][1]}" target="_blank" rel="noopener">Quelle</a>`:''}</p><small>${zfZl(zf.B[j].w)}</small></div>`}).join('')}</div><small>${cam.mode==='view'?'Anteile im Umkreis von 1 km. ':''}Bäume und Flächen sind rekonstruiert, die Zahlen geschätzt.${hf?' Die Häuser sind sinnbildlich gezeichnet, ein Dorfplan lag nicht vor.':''}</small>`}
+function zfChips(){const J=[...ZJ.map(z=>z[0]),...(G&&mode==='sim'&&G.y!==2026?['spiel']:[])],r=(s,n)=>`<div class="zj" role="group" aria-label="${n}"><small>${n}</small>${J.map(j=>`<button data-s="${s}" data-j="${j}" aria-pressed="${zf[s]===j}" class="${zf[s]===j?'on':''}">${zfN(j)}</button>`).join('')}</div>`;$('zfC').innerHTML=r('l','Links')+r('r','Rechts');$('zfC').querySelectorAll('.zj').forEach(e=>{const b=e.querySelector('.on');if(b)e.scrollLeft=b.offsetLeft-e.offsetLeft-120});$('zfC').querySelectorAll('button').forEach(b=>b.onclick=()=>{zfHalt(1);const s=b.dataset.s,o=s==='l'?'r':'l',j=b.dataset.j==='spiel'?'spiel':+b.dataset.j;if(zf[o]===j)zf[o]=zf[s];zf[s]=j;zfNeu();const n=$('zfC').querySelector(`[data-s="${s}"].on`);n&&n.focus({preventScroll:true})})}
+/* Abspielen: alle Jahre nacheinander, weich überblendet */
+function zfLauf(){const w=++zfW;zf.lauf=1;$('zfP').textContent='Anhalten';$('zfL').hidden=$('zfK').hidden=$('zfR').hidden=$('zfM').hidden=true;const J=ZJ.map(z=>z[0]);let i=0;const los=()=>{if(!zf.an||w!==zfW)return;if(i>=J.length)return zfHalt();const j=J[i++],b=zfBild(j),B=$('zfB'),alt=B.children[B.children.length-1],c=b.c;c.style.clipPath='none';c.style.transition='none';if(alt===c){c.style.opacity=1}else{if(alt)alt.style.clipPath='none';c.style.opacity=0;B.replaceChildren(...(alt?[alt]:[]),c);c.getBoundingClientRect();if(!calm)c.style.transition='opacity 1.3s ease';c.style.opacity=1}$('zfL').hidden=false;$('zfL').textContent=zfN(j);zfText([j]);setTimeout(los,3600)};$('zfB').replaceChildren(zf.B[zf.l]?zf.B[zf.l].c:'');los()}
+function zfHalt(still){if(!zf.lauf)return;zf.lauf=0;zfW++;if($('zfP'))$('zfP').textContent='Abspielen';if(!still&&zf.an)zfNeu()}
+let zfRs=0;addEventListener('resize',()=>{if(!zf.an)return;clearTimeout(zfRs);zfRs=setTimeout(()=>{if(!zf.an)return;zfHalt(1);resize();zf.B={};zfNeu()},350)});
+$('vZeit').onclick=()=>zeitfenster();
+BIND.wandel=S=>{const b=S.querySelector('#wZf');if(b)b.onclick=()=>zeitfenster(1750,2026)};

@@ -1,11 +1,5 @@
 {
- "gleich": false,
+ "gleich": true,
  "stand": "26.12.2026",
- "neu": [
-  "Spuren bestimmen: 19 Fährten, Federn und andere Funde",
-  "Wetter: Nebel in den Senken, Reif, Schauer, Pfützen und Gewitter",
-  "„Tiere suchen“ fragt, wonach du suchst",
-  "Menü in vier Gruppen geordnet",
-  "Haushalt bekommt Punkte nach der Aussicht auf fünf Jahre"
- ]
+ "neu": []
 }

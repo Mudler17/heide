@@ -108,7 +108,7 @@ function species(G){const s=G.st||(G.st=stat(G.veg)),w=G.wl,q=(x,a)=>1-Math.exp(
  A('Wolf',G.wolf?.55+.07*G.wolf:.05,'seit einigen Jahren mit einem Rudel im Gebiet')]}
 function measure(G){G.st=stat(G.veg);G.core=stat(G.veg,1);if(!G.art)G.art=species(G);if(!G.vis)G.vis=95000;G.U=G.wis.length+G.hor.length*.6+G.deer*.4;
  const o=G.st.open,op=o<.35?sst(.05,.35,o):1-sst(.6,.95,o),ar=G.art.reduce((s,a)=>s+a.v,0)/G.art.length/100;
- const p={'Offenland-Mosaik':op,'Futter & Kondition':G.wis.length+G.hor.length+G.deer>5?sst(.3,.75,G.cond):.1,'Erbgut der Wisente':G.wis.length?1-sst(.12,.45,G.inb):0,'Wasserstand':sst(.1,.8,G.wl),'Artenvielfalt':ar};if(G.budget)p['Haushalt']=sst(-300000,300000,G.money);
+ const p={'Offenland-Mosaik':op,'Futter & Kondition':G.wis.length+G.hor.length+G.deer>5?sst(.3,.75,G.cond):.1,'Erbgut der Wisente':G.wis.length?1-sst(.12,.45,G.inb):0,'Wasserstand':sst(.1,.8,G.wl),'Artenvielfalt':ar};if(G.budget){const n=Object.values(planInc(G)).reduce((a,b)=>a+b)-Object.values(planCost(G)).reduce((a,b)=>a+b);/* Kontostand in fünf Jahren, wenn es so weitergeht */p['Haushalt']=sst(-300000,300000,Math.min(G.money,G.money+5*n))}
  G.parts=p;const v=Object.values(p),mean=v.reduce((a,b)=>a+b)/v.length,mi=Math.min(...v),h=G.hist.slice(-5).map(x=>x.ix),sw=h.length>2?Math.max(...h)-Math.min(...h):0;G.idx=Math.round(clamp(mean*.72+mi*.28-sw/100*.15)*100)}
 function snapHist(G){const s=G.st;G.hist.push({y:G.y,F:s.F,S:s.S,G:s.G+s.A,E:s.E,D:s.D,w:G.wis.length,h:G.hor.length,d:Math.round(G.deer),c:G.cond,e:Math.round(G.money),ix:G.idx,b:G.yr.burn||0});if(G.hist.length>400)G.hist.shift()}
 /* Warum? – rückwärts gelesene Ursachenketten */

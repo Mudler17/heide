@@ -8,7 +8,7 @@ JS = (pathlib.Path(__file__).parent / 'verhalten.py').read_text(encoding='utf8')
 class D(http.server.SimpleHTTPRequestHandler):
     def log_message(self, *a): pass
 srv = http.server.ThreadingHTTPServer(('127.0.0.1', 0), functools.partial(D, directory=str(W))); threading.Thread(target=srv.serve_forever, daemon=True).start()
-F = []
+GRENZE = .08; F = []
 def pruefe(n, ok, z=''):
     print('ok     ' if ok else 'FEHLER ', n, str(z)[:900], flush=True); ok or F.append(n)
 with sync_playwright() as pw:
@@ -32,7 +32,9 @@ with sync_playwright() as pw:
                 s.evaluate('k=>hinter(k,8)', k); pruefe(['', 'Pferde', 'Hirsche'][k] + ' mit Körpern', s.evaluate('__t.t3N') >= 3, s.evaluate('__t.t3N'))
             r = s.evaluate("()=>{const t=__t,g=t.gl;while(g.getError());step(50,2,1);step(50,2,1);return g.getError()}"); pruefe('keine Grafikfehler', r == 0, r)
             r = s.evaluate("()=>{const t=__t;t.flyTo(t.PTS[0]);step(100,60);document.querySelector('#vBack').click();step(100,60);step(50,2,1);return t.t3N}"); pruefe('im Luftbild keine Körper', r == 0, r)
-            r = s.evaluate("()=>{const t=__t;t.flyTo(t.PTS.find(p=>p.k==='wueste'));step(100,60);hinter(0,14);const T=Date.now();step(33,200);return(Date.now()-T)/200}"); pruefe('Rechenzeit je Bild ohne Zeichnen', r < 16, round(r, 2))
+            r = s.evaluate("()=>{const t=__t;t.flyTo(t.PTS.find(p=>p.k==='wueste'));step(100,60);hinter(0,14);const L=[],E=[];for(let k=0;k<7;k++){let T=Date.now(),x=0;for(let i=0;i<4e6;i++)x+=Math.sin(i)*Math.sqrt(i);window.__x=x;E.push(Date.now()-T);T=Date.now();step(33,30);L.push((Date.now()-T)/30)}const m=a=>a.sort((p,q)=>p-q)[3];return[m(L),m(E)]}")
+            # Prüfrechner sind verschieden schnell: gemessen wird im Verhältnis zu einer festen Rechenaufgabe, Median aus sieben Durchgängen
+            print('Messung', r); pruefe('Rechenzeit je Bild ohne Zeichnen', r[0] < 16 or r[0] / max(1, r[1]) < GRENZE, r)
         pruefe('keine Fehlermeldungen ' + stufe, not K, K[:3]); s.close()
     b.close()
 print('Fehler:', F); sys.exit(bool(F))

@@ -6,13 +6,14 @@ permissions:
 jobs:
   holen:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
       - run: pip install numpy
-      - run: python werkzeuge/gelaende.py
+      # Das Gelände ändert sich kaum: nur laden, wenn es fehlt
+      - run: test -s daten/gelaende.bin || python werkzeuge/gelaende.py
       - run: python werkzeuge/klaenge.py
       - run: python werkzeuge/bilder.py
       - run: |

@@ -201,9 +201,9 @@ let BLQ=null;const BLM={},esc_=t=>String(t).replace(/[&<>"']/g,c=>'&#'+c.charCod
 const bildQuellen=()=>BLQ||(BLQ=/^http/.test(location.protocol)?fetch(BASIS+'bilder/quellen.json').then(r=>r.ok?r.json():{}).catch(()=>({})):Promise.resolve({}));
 /* Angaben zu einem Bild: Adresse, Größe, Urheber, Lizenz, Dateiseite */
 const bildAngaben=k=>BLM[k]||(BLM[k]=(async()=>{const l=(await bildQuellen())[k];if(l&&l.datei===BILD[k])return{...l,url:BASIS+'bilder/'+l.lokal};
- const r=await fetch('https://commons.wikimedia.org/w/api.php?'+new URLSearchParams({action:'query',format:'json',formatversion:2,origin:'*',prop:'imageinfo',iiprop:'url|extmetadata',iiurlwidth:500,iiextmetadatafilter:'Artist|LicenseShortName|LicenseUrl|Attribution',titles:'File:'+BILD[k]}));
+ const r=await fetch('https://commons.wikimedia.org/w/api.php?'+new URLSearchParams({action:'query',format:'json',formatversion:2,origin:'*',prop:'imageinfo',iiprop:'url|user|extmetadata',iiurlwidth:500,iiextmetadatafilter:'Artist|LicenseShortName|LicenseUrl|Attribution',titles:'File:'+BILD[k]}));
  const i=(await r.json()).query.pages[0].imageinfo[0],m=i.extmetadata||{},w=q=>m[q]?m[q].value:'';
- return{url:i.thumburl,b:i.thumbwidth,h:i.thumbheight,autor:nurText(w('Attribution')||w('Artist')).slice(0,120)||'siehe Dateiseite',lizenz:nurText(w('LicenseShortName'))||'siehe Dateiseite',lizenzlink:httpsNur(w('LicenseUrl')),seite:i.descriptionurl}})().catch(()=>{setTimeout(()=>delete BLM[k],15000);return null}));
+ return{url:i.thumburl,b:i.thumbwidth,h:i.thumbheight,autor:nurText(w('Attribution')||w('Artist')).slice(0,120)||(i.user?'Commons-Nutzer '+i.user:'siehe Dateiseite'),lizenz:nurText(w('LicenseShortName'))||'siehe Dateiseite',lizenzlink:httpsNur(w('LicenseUrl')),seite:i.descriptionurl}})().catch(()=>{setTimeout(()=>delete BLM[k],15000);return null}));
 /* Platzhalter für den HTML-Text. Er füllt sich, sobald er in der Seite steht, und verschwindet ohne Netz. */
 function bildBox(k,name){if(!BILD[k]||!/^http/.test(location.protocol))return'';Promise.resolve().then(()=>bildFuellen());return`<figure class="foto" data-foto="${k}" data-name="${esc_(name)}"></figure>`}
 function bildFuellen(){for(const F of document.querySelectorAll('.foto:not([data-da])')){F.dataset.da=1;const k=F.dataset.foto;bildAngaben(k).then(b=>{if(!F.isConnected)return;if(!b||!httpsNur(b.seite))return F.remove();

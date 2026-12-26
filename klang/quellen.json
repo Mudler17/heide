@@ -26,7 +26,8 @@
   "lizenzlink": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
   "seite": "https://commons.wikimedia.org/wiki/File:Tawny_Owl_%28Strix_aluco%29_%28W1CDR0001519_BD8%29.ogg",
   "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/91/Tawny_Owl_%28Strix_aluco%29_%28W1CDR0001519_BD8%29.ogg/Tawny_Owl_%28Strix_aluco%29_%28W1CDR0001519_BD8%29.ogg.mp3",
-  "laut": 0.6
+  "laut": 0.6,
+  "lokal": true
  },
  "kuckuck": {
   "name": "Kuckuck",
@@ -35,7 +36,8 @@
   "lizenzlink": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
   "seite": "https://commons.wikimedia.org/wiki/File:Common_Cuckoo_%28Cuculus_canorus%29_%28W1CDR0001463_BD1%29.ogg",
   "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a4/Common_Cuckoo_%28Cuculus_canorus%29_%28W1CDR0001463_BD1%29.ogg/Common_Cuckoo_%28Cuculus_canorus%29_%28W1CDR0001463_BD1%29.ogg.mp3",
-  "laut": 0.5
+  "laut": 0.5,
+  "lokal": true
  },
  "rabe": {
   "name": "Kolkrabe",
@@ -44,7 +46,8 @@
   "lizenzlink": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
   "seite": "https://commons.wikimedia.org/wiki/File:Common_Raven_%28Corvus_corax%29_%28W1CDR0001449_BD6%29.ogg",
   "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/16/Common_Raven_%28Corvus_corax%29_%28W1CDR0001449_BD6%29.ogg/Common_Raven_%28Corvus_corax%29_%28W1CDR0001449_BD6%29.ogg.mp3",
-  "laut": 0.6
+  "laut": 0.6,
+  "lokal": true
  },
  "hirsch": {
   "name": "Rothirsch",
@@ -73,7 +76,8 @@
   "lizenzlink": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
   "seite": "https://commons.wikimedia.org/wiki/File:Gryllus_campestris_-_sound.ogg",
   "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/9c/Gryllus_campestris_-_sound.ogg/Gryllus_campestris_-_sound.ogg.mp3",
-  "laut": 0.22
+  "laut": 0.22,
+  "lokal": true
  },
  "frosch": {
   "name": "Seefrosch",
@@ -82,7 +86,8 @@
   "lizenzlink": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
   "seite": "https://commons.wikimedia.org/wiki/File:Marsh_frog_%28Pelophylax_ridibundus%29_call.ogg",
   "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/59/Marsh_frog_%28Pelophylax_ridibundus%29_call.ogg/Marsh_frog_%28Pelophylax_ridibundus%29_call.ogg.mp3",
-  "laut": 0.45
+  "laut": 0.45,
+  "lokal": true
  },
  "meise": {
   "name": "Kohlmeise",
@@ -91,7 +96,8 @@
   "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0/deed.de",
   "seite": "https://commons.wikimedia.org/wiki/File:Parus_major_song.ogg",
   "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/eb/Parus_major_song.ogg/Parus_major_song.ogg.mp3",
-  "laut": 0.45
+  "laut": 0.45,
+  "lokal": true
  },
  "specht": {
   "name": "Buntspecht (Trommeln)",
@@ -110,6 +116,7 @@
   "lizenzlink": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
   "seite": "https://commons.wikimedia.org/wiki/File:Anser_anser_-_Greylag_Goose_XC436358.mp3",
   "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Anser_anser_-_Greylag_Goose_XC436358.mp3",
-  "laut": 0.5
+  "laut": 0.5,
+  "lokal": true
  }
 }

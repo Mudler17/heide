@@ -99,6 +99,226 @@
   "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0",
   "seite": "https://commons.wikimedia.org/wiki/File:White-tailed-eagle.jpg"
  },
+ "t:ziegenmelker": {
+  "datei": "Şivanxapînok.jpg",
+  "lokal": "t-ziegenmelker.jpg",
+  "b": 500,
+  "h": 335,
+  "autor": "Dûrzan cîrano",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:%C5%9Eivanxap%C3%AEnok.jpg"
+ },
+ "t:heidelerche": {
+  "datei": "Lullula_arborea_(Ján_Svetlík).jpg",
+  "lokal": "t-heidelerche.jpg",
+  "b": 500,
+  "h": 340,
+  "autor": "Ján Svetlík",
+  "lizenz": "CC BY-SA 2.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/2.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Lullula_arborea_(J%C3%A1n_Svetl%C3%ADk).jpg"
+ },
+ "t:neuntoeter": {
+  "datei": "Red-backed_shrike.jpg",
+  "lokal": "t-neuntoeter.jpg",
+  "b": 500,
+  "h": 312,
+  "autor": "Antonios Tsaknakis",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/4.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Red-backed_shrike.jpg"
+ },
+ "t:raubwuerger": {
+  "datei": "Lanius_excubitor_1_(Marek_Szczepanek).jpg",
+  "lokal": "t-raubwuerger.jpg",
+  "b": 500,
+  "h": 337,
+  "autor": "Marek Szczepanek",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "seite": "https://commons.wikimedia.org/wiki/File:Lanius_excubitor_1_(Marek_Szczepanek).jpg"
+ },
+ "t:steinschmaetzer": {
+  "datei": "Steinschmaetzer_Northern_wheatear_male.jpg",
+  "lokal": "t-steinschmaetzer.jpg",
+  "b": 500,
+  "h": 500,
+  "autor": "Andreas Trepte",
+  "lizenz": "CC BY-SA 2.5",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/2.5",
+  "seite": "https://commons.wikimedia.org/wiki/File:Steinschmaetzer_Northern_wheatear_male.jpg"
+ },
+ "t:brachpieper": {
+  "datei": "Anthus_campestris-3.jpg",
+  "lokal": "t-brachpieper.jpg",
+  "b": 500,
+  "h": 298,
+  "autor": "Dûrzan cîrano",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Anthus_campestris-3.jpg"
+ },
+ "t:eidechse": {
+  "datei": "M_Zauneidechse1_Edit1.jpg",
+  "lokal": "t-eidechse.jpg",
+  "b": 500,
+  "h": 333,
+  "autor": "böhringer friedrich",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:M_Zauneidechse1_Edit1.jpg"
+ },
+ "t:schlingnatter": {
+  "datei": "CoronellaAustriaca3.jpg",
+  "lokal": "t-schlingnatter.jpg",
+  "b": 500,
+  "h": 336,
+  "autor": "Christian Fischer",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:CoronellaAustriaca3.jpg"
+ },
+ "t:triops": {
+  "datei": "Triops_cancriformis_spain_green_03.jpg",
+  "lokal": "t-triops.jpg",
+  "b": 500,
+  "h": 281,
+  "autor": "Dat doris",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/4.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Triops_cancriformis_spain_green_03.jpg"
+ },
+ "t:warzenbeisser": {
+  "datei": "Warzenbeißer_(Decticus_verrucivorus)_m_02_(HS).jpg",
+  "lokal": "t-warzenbeisser.jpg",
+  "b": 500,
+  "h": 375,
+  "autor": "Harald Süpfle",
+  "lizenz": "CC BY-SA 2.5",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/2.5",
+  "seite": "https://commons.wikimedia.org/wiki/File:Warzenbei%C3%9Fer_(Decticus_verrucivorus)_m_02_(HS).jpg"
+ },
+ "t:sandlauf": {
+  "datei": "Cicindela_sylvatica_rubescens_front.jpg",
+  "lokal": "t-sandlauf.jpg",
+  "b": 500,
+  "h": 442,
+  "autor": "Siga",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Cicindela_sylvatica_rubescens_front.jpg"
+ },
+ "t:widder": {
+  "datei": "Rhagades_pruni.jpg",
+  "lokal": "t-widder.jpg",
+  "b": 500,
+  "h": 326,
+  "autor": "Dumi",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Rhagades_pruni.jpg"
+ },
+ "t:samtfalter": {
+  "datei": "Hipparchia_semele.jpg",
+  "lokal": "t-samtfalter.jpg",
+  "b": 500,
+  "h": 334,
+  "autor": "Katja Schäfer",
+  "lizenz": "CC BY-SA 3.0 de",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "seite": "https://commons.wikimedia.org/wiki/File:Hipparchia_semele.jpg"
+ },
+ "t:sandbiene": {
+  "datei": "Andrena_flavipes_fg01.jpg",
+  "lokal": "t-sandbiene.jpg",
+  "b": 500,
+  "h": 365,
+  "autor": "Fritz Geller-Grimm",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Andrena_flavipes_fg01.jpg"
+ },
+ "t:eichenbock": {
+  "datei": "Cerambyx_scopolii.jpg",
+  "lokal": "t-eichenbock.jpg",
+  "b": 500,
+  "h": 353,
+  "autor": "Commons-Nutzer Wofl~commonswiki",
+  "lizenz": "CC BY-SA 2.0 de",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+  "seite": "https://commons.wikimedia.org/wiki/File:Cerambyx_scopolii.jpg"
+ },
+ "t:blaeuling": {
+  "datei": "Glaucopsyche_alcon-01_(xndr).jpg",
+  "lokal": "t-blaeuling.jpg",
+  "b": 500,
+  "h": 333,
+  "autor": "Svdmolen",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Glaucopsyche_alcon-01_(xndr).jpg"
+ },
+ "t:galloway": {
+  "datei": "Galloway_mom.jpg",
+  "lokal": "t-galloway.jpg",
+  "b": 500,
+  "h": 346,
+  "autor": "S. Rae from Scotland, UK",
+  "lizenz": "CC BY 2.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by/2.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Galloway_mom.jpg"
+ },
+ "t:bueffel": {
+  "datei": "Wasserbüffel_(25787818312).jpg",
+  "lokal": "t-bueffel.jpg",
+  "b": 500,
+  "h": 333,
+  "autor": "Eleleleven from Bielefeld, Deutschland",
+  "lizenz": "CC BY-SA 2.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/2.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Wasserb%C3%BCffel_(25787818312).jpg"
+ },
+ "t:konik": {
+  "datei": "Konik2.jpg",
+  "lokal": "t-konik.jpg",
+  "b": 500,
+  "h": 333,
+  "autor": "Hans Pama",
+  "lizenz": "CC BY 2.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by/2.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Konik2.jpg"
+ },
+ "t:schnucke": {
+  "datei": "Graue_gehörnte_Heidschnucke_qtl1.jpg",
+  "lokal": "t-schnucke.jpg",
+  "b": 500,
+  "h": 387,
+  "autor": "Quartl",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Graue_geh%C3%B6rnte_Heidschnucke_qtl1.jpg"
+ },
+ "t:reh": {
+  "datei": "Chevreuil(brocard)-HAYE_sylvain.jpg",
+  "lokal": "t-reh.jpg",
+  "b": 500,
+  "h": 333,
+  "autor": "Sylvouille at French Wikipedia",
+  "lizenz": "CC BY-SA 1.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/1.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Chevreuil(brocard)-HAYE_sylvain.jpg"
+ },
+ "t:sau": {
+  "datei": "Wildsau_im_wilderlebnispark_daun.jpg",
+  "lokal": "t-sau.jpg",
+  "b": 500,
+  "h": 333,
+  "autor": "Superbass",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Wildsau_im_wilderlebnispark_daun.jpg"
+ },
  "t:fuchs": {
   "datei": "Vulpes_vulpes_1_(Martin_Mecnarowski).jpg",
   "lokal": "t-fuchs.jpg",
@@ -199,6 +419,476 @@
   "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0",
   "seite": "https://commons.wikimedia.org/wiki/File:K%C3%A4gu_%C3%B5unapuul.jpg"
  },
+ "t:mausohr": {
+  "datei": "Myotis_myotis_Großes_Mausohr2.jpg",
+  "lokal": "t-mausohr.jpg",
+  "b": 500,
+  "h": 333,
+  "autor": "MissMhisi",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/4.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Myotis_myotis_Gro%C3%9Fes_Mausohr2.jpg"
+ },
+ "t:moorfrosch": {
+  "datei": "RanaArvalisFemale.jpg",
+  "lokal": "t-moorfrosch.jpg",
+  "b": 500,
+  "h": 353,
+  "autor": "Commons-Nutzer Fice",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "seite": "https://commons.wikimedia.org/wiki/File:RanaArvalisFemale.jpg"
+ },
+ "t:ringelnatter": {
+  "datei": "2017.07.17.-21-Tiefer_See_oder_Grubensee-Storkow_(Mark)--Ringelnatter.jpg",
+  "lokal": "t-ringelnatter.jpg",
+  "b": 500,
+  "h": 322,
+  "autor": "Andreas Eichler",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/4.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:2017.07.17.-21-Tiefer_See_oder_Grubensee-Storkow_(Mark)--Ringelnatter.jpg"
+ },
+ "t:goldammer": {
+  "datei": "Goldammer_EO5P7899-2.jpg",
+  "lokal": "t-goldammer.jpg",
+  "b": 500,
+  "h": 281,
+  "autor": "Frank Liebig",
+  "lizenz": "CC BY-SA 3.0 de",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "seite": "https://commons.wikimedia.org/wiki/File:Goldammer_EO5P7899-2.jpg"
+ },
+ "t:schwarzkehlchen": {
+  "datei": "Stonechat_(Saxicola_rubicola)_male,_Beaulieu,_Hampshire.jpg",
+  "lokal": "t-schwarzkehlchen.jpg",
+  "b": 500,
+  "h": 544,
+  "autor": "Charles J. Sharp",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/4.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Stonechat_(Saxicola_rubicola)_male,_Beaulieu,_Hampshire.jpg"
+ },
+ "t:stieglitz": {
+  "datei": "12_bis_13_Zentimeter_Körperlänge_erreicht_der_Stieglitz_(Distelfink)._13.jpg",
+  "lokal": "t-stieglitz.jpg",
+  "b": 500,
+  "h": 429,
+  "autor": "Holger Uwe Schmitt",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/4.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:12_bis_13_Zentimeter_K%C3%B6rperl%C3%A4nge_erreicht_der_Stieglitz_(Distelfink)._13.jpg"
+ },
+ "t:star": {
+  "datei": "Sturnus_vulgaris_2_(Marek_Szczepanek).jpg",
+  "lokal": "t-star.jpg",
+  "b": 500,
+  "h": 338,
+  "autor": "Marek Szczepanek",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "seite": "https://commons.wikimedia.org/wiki/File:Sturnus_vulgaris_2_(Marek_Szczepanek).jpg"
+ },
+ "t:graureiher": {
+  "datei": "Grey_Heron,_Ardea_cinerea,_at_Pilanesberg_National_Park,_Northwest_Province,_South_Africa_(28569532395).jpg",
+  "lokal": "t-graureiher.jpg",
+  "b": 500,
+  "h": 703,
+  "autor": "Derek Keats from Johannesburg, South Africa",
+  "lizenz": "CC BY 2.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by/2.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Grey_Heron,_Ardea_cinerea,_at_Pilanesberg_National_Park,_Northwest_Province,_South_Africa_(28569532395).jpg"
+ },
+ "t:eichhoernchen": {
+  "datei": "Perched_red_squirrel_(Sciurus_vulgaris).jpg",
+  "lokal": "t-eichhoernchen.jpg",
+  "b": 500,
+  "h": 378,
+  "autor": "hedera.baltica",
+  "lizenz": "CC BY-SA 2.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/2.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Perched_red_squirrel_(Sciurus_vulgaris).jpg"
+ },
+ "t:igel": {
+  "datei": "Erinaceus_europaeus_LC0119.jpg",
+  "lokal": "t-igel.jpg",
+  "b": 500,
+  "h": 375,
+  "autor": "Jörg Hempel",
+  "lizenz": "CC BY-SA 2.0 de",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+  "seite": "https://commons.wikimedia.org/wiki/File:Erinaceus_europaeus_LC0119.jpg"
+ },
+ "t:pfauenauge": {
+  "datei": "Tagpfauenauge_Aglais_io.jpg",
+  "lokal": "t-pfauenauge.jpg",
+  "b": 500,
+  "h": 333,
+  "autor": "Morbakka",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/4.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Tagpfauenauge_Aglais_io.jpg"
+ },
+ "t:zitronenfalter": {
+  "datei": "Zitronenfalter_auf_Sommerflieder.jpg",
+  "lokal": "t-zitronenfalter.jpg",
+  "b": 500,
+  "h": 418,
+  "autor": "Arieswings",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/4.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Zitronenfalter_auf_Sommerflieder.jpg"
+ },
+ "t:libelle": {
+  "datei": "9,5_bis11_Zentimeter_kann_die_Flügelspannweite_der_blaugrünen_Mosaikjungfer_sein._03.jpg",
+  "lokal": "t-libelle.jpg",
+  "b": 500,
+  "h": 508,
+  "autor": "Holger Uwe Schmitt",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/4.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:9,5_bis11_Zentimeter_kann_die_Fl%C3%BCgelspannweite_der_blaugr%C3%BCnen_Mosaikjungfer_sein._03.jpg"
+ },
+ "t:dachs": {
+  "datei": "Badger-badger.jpg",
+  "lokal": "t-dachs.jpg",
+  "b": 500,
+  "h": 375,
+  "autor": "BadgerHero",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Badger-badger.jpg"
+ },
+ "t:waschbaer": {
+  "datei": "Raccoon_in_Central_Park_(35264).jpg",
+  "lokal": "t-waschbaer.jpg",
+  "b": 500,
+  "h": 392,
+  "autor": "Rhododendrites",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/4.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Raccoon_in_Central_Park_(35264).jpg"
+ },
+ "t:kaninchen": {
+  "datei": "Oryctolagus_cuniculus_Tasmania_2.jpg",
+  "lokal": "t-kaninchen.jpg",
+  "b": 500,
+  "h": 625,
+  "autor": "JJ Harrison ( https://www.jjharrison.com.au/ )",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Oryctolagus_cuniculus_Tasmania_2.jpg"
+ },
+ "t:hermelin": {
+  "datei": "Mustela.erminea.jpg",
+  "lokal": "t-hermelin.jpg",
+  "b": 500,
+  "h": 333,
+  "autor": "James Lindsey at Ecology of Commanster",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Mustela.erminea.jpg"
+ },
+ "t:schwarzspecht": {
+  "datei": "Schwarzspecht.jpg",
+  "lokal": "t-schwarzspecht.jpg",
+  "b": 500,
+  "h": 760,
+  "autor": "Steffen Hannert",
+  "lizenz": "Copyrighted free use",
+  "lizenzlink": "",
+  "seite": "https://commons.wikimedia.org/wiki/File:Schwarzspecht.jpg"
+ },
+ "t:wendehals": {
+  "datei": "Jynx_torquilla_vlaskop_cropped.jpg",
+  "lokal": "t-wendehals.jpg",
+  "b": 500,
+  "h": 345,
+  "autor": "Jynx_torquilla_vlaskop.jpg : Martien Brand from Mariënberg, The Netherlands derivative work: Bogbumper ( talk )",
+  "lizenz": "CC BY 2.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by/2.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Jynx_torquilla_vlaskop_cropped.jpg"
+ },
+ "t:rotmilan": {
+  "datei": "Milvus_milvus_R(ThKraft).jpg",
+  "lokal": "t-rotmilan.jpg",
+  "b": 500,
+  "h": 667,
+  "autor": "Thomas Kraft ( ThKraft )",
+  "lizenz": "CC BY-SA 2.5",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/2.5",
+  "seite": "https://commons.wikimedia.org/wiki/File:Milvus_milvus_R(ThKraft).jpg"
+ },
+ "t:rohrweihe": {
+  "datei": "Circus_aeruginosus_flight_frontal_crop.jpg",
+  "lokal": "t-rohrweihe.jpg",
+  "b": 500,
+  "h": 398,
+  "autor": "Paco Gómez from Castellón, Spain",
+  "lizenz": "CC BY-SA 2.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/2.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Circus_aeruginosus_flight_frontal_crop.jpg"
+ },
+ "t:baumfalke": {
+  "datei": "Eurasian_Hobby_(14574008925)_(cropped).jpg",
+  "lokal": "t-baumfalke.jpg",
+  "b": 500,
+  "h": 333,
+  "autor": "Mike Prince from Bangalore, India",
+  "lizenz": "CC BY 2.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by/2.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Eurasian_Hobby_(14574008925)_(cropped).jpg"
+ },
+ "t:weissstorch": {
+  "datei": "Ciconia_ciconia_(aka).jpg",
+  "lokal": "t-weissstorch.jpg",
+  "b": 500,
+  "h": 658,
+  "autor": "André Karwath aka Aka",
+  "lizenz": "CC BY-SA 2.5",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/2.5",
+  "seite": "https://commons.wikimedia.org/wiki/File:Ciconia_ciconia_(aka).jpg"
+ },
+ "t:graugans": {
+  "datei": "Greylag-Goose.jpg",
+  "lokal": "t-graugans.jpg",
+  "b": 500,
+  "h": 500,
+  "autor": "Andreas Trepte",
+  "lizenz": "CC BY-SA 2.5",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/2.5",
+  "seite": "https://commons.wikimedia.org/wiki/File:Greylag-Goose.jpg"
+ },
+ "t:kiebitz": {
+  "datei": "Northern-Lapwing-Vanellus-vanellus_crop.jpg",
+  "lokal": "t-kiebitz.jpg",
+  "b": 500,
+  "h": 427,
+  "autor": "Andreas Trepte , derivative work MPF",
+  "lizenz": "CC BY-SA 2.5",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/2.5",
+  "seite": "https://commons.wikimedia.org/wiki/File:Northern-Lapwing-Vanellus-vanellus_crop.jpg"
+ },
+ "t:bekassine": {
+  "datei": "Gallinago_gallinago_a1.JPG",
+  "lokal": "t-bekassine.jpg",
+  "b": 500,
+  "h": 469,
+  "autor": "Alpsdake",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Gallinago_gallinago_a1.JPG"
+ },
+ "t:eisvogel": {
+  "datei": "Ein_Eisvogel_im_Schwebflug.jpg",
+  "lokal": "t-eisvogel.jpg",
+  "b": 500,
+  "h": 333,
+  "autor": "Joefrei",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Ein_Eisvogel_im_Schwebflug.jpg"
+ },
+ "t:grauammer": {
+  "datei": "Emberiza_calandra,_mâle_chantant_(Matthieu_Gauvain).jpg",
+  "lokal": "t-grauammer.jpg",
+  "b": 500,
+  "h": 374,
+  "autor": "Falcoperegrinus (Matthieu Gauvain)",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Emberiza_calandra,_m%C3%A2le_chantant_(Matthieu_Gauvain).jpg"
+ },
+ "t:sperbergrasmuecke": {
+  "datei": "Curruca_nisoria_378155893_(cropped).jpg",
+  "lokal": "t-sperbergrasmuecke.jpg",
+  "b": 500,
+  "h": 582,
+  "autor": "Christoph Moning",
+  "lizenz": "CC BY 4.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by/4.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Curruca_nisoria_378155893_(cropped).jpg"
+ },
+ "t:rotbauchunke": {
+  "datei": "Bombina_bombina_1_(Marek_Szczepanek)_tight_crop.jpg",
+  "lokal": "t-rotbauchunke.jpg",
+  "b": 500,
+  "h": 375,
+  "autor": "Marek Szczepanek",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "seite": "https://commons.wikimedia.org/wiki/File:Bombina_bombina_1_(Marek_Szczepanek)_tight_crop.jpg"
+ },
+ "t:kammmolch": {
+  "datei": "TriturusCristatus.jpg",
+  "lokal": "t-kammmolch.jpg",
+  "b": 500,
+  "h": 277,
+  "autor": "Christian Fischer",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:TriturusCristatus.jpg"
+ },
+ "t:erdkroete": {
+  "datei": "Bufo_bufo_sitting-Iric2006.jpg",
+  "lokal": "t-erdkroete.jpg",
+  "b": 500,
+  "h": 378,
+  "autor": "Iric",
+  "lizenz": "CC BY-SA 2.5",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/2.5",
+  "seite": "https://commons.wikimedia.org/wiki/File:Bufo_bufo_sitting-Iric2006.jpg"
+ },
+ "t:blindschleiche": {
+  "datei": "AnguisFragilis_Collage.jpg",
+  "lokal": "t-blindschleiche.jpg",
+  "b": 500,
+  "h": 563,
+  "autor": "Christian Fischer",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/4.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:AnguisFragilis_Collage.jpg"
+ },
+ "t:sandschrecke": {
+  "datei": "Blauflügelige_Ödlandschrecke.jpg",
+  "lokal": "t-sandschrecke.jpg",
+  "b": 500,
+  "h": 442,
+  "autor": "JonskiC",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/4.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Blaufl%C3%BCgelige_%C3%96dlandschrecke.jpg"
+ },
+ "t:feldgrille": {
+  "datei": "Feldgrille.jpg",
+  "lokal": "t-feldgrille.jpg",
+  "b": 500,
+  "h": 375,
+  "autor": "Commons-Nutzer Maksim",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "seite": "https://commons.wikimedia.org/wiki/File:Feldgrille.jpg"
+ },
+ "t:sandohrwurm": {
+  "datei": "Labidura_riparia_070819.jpg",
+  "lokal": "t-sandohrwurm.jpg",
+  "b": 500,
+  "h": 586,
+  "autor": "Accipiter",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Labidura_riparia_070819.jpg"
+ },
+ "t:widderbock": {
+  "datei": "Clytus_arietis02.jpg",
+  "lokal": "t-widderbock.jpg",
+  "b": 500,
+  "h": 381,
+  "autor": "Commons-Nutzer Kulac",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "seite": "https://commons.wikimedia.org/wiki/File:Clytus_arietis02.jpg"
+ },
+ "t:schwalbenschwanz": {
+  "datei": "Papilio_Machaon_imago_01.jpeg",
+  "lokal": "t-schwalbenschwanz.jpg",
+  "b": 500,
+  "h": 332,
+  "autor": "hamon jp",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Papilio_Machaon_imago_01.jpeg"
+ },
+ "t:feuerfalter": {
+  "datei": "Kleiner_Feuerfalter1.jpg",
+  "lokal": "t-feuerfalter.jpg",
+  "b": 500,
+  "h": 472,
+  "autor": "Quartl",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Kleiner_Feuerfalter1.jpg"
+ },
+ "t:schachbrett": {
+  "datei": "Melanargia_galathea_top_MichaD.jpg",
+  "lokal": "t-schachbrett.jpg",
+  "b": 500,
+  "h": 334,
+  "autor": "MichaD",
+  "lizenz": "CC BY-SA 2.5",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/2.5",
+  "seite": "https://commons.wikimedia.org/wiki/File:Melanargia_galathea_top_MichaD.jpg"
+ },
+ "t:trauermantel": {
+  "datei": "Kootenay.Trauermantel.P1023221.jpg",
+  "lokal": "t-trauermantel.jpg",
+  "b": 500,
+  "h": 281,
+  "autor": "Bautsch",
+  "lizenz": "CC0",
+  "lizenzlink": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "seite": "https://commons.wikimedia.org/wiki/File:Kootenay.Trauermantel.P1023221.jpg"
+ },
+ "t:grossfuchs": {
+  "datei": "Nymphalis_polychloros.jpg",
+  "lokal": "t-grossfuchs.jpg",
+  "b": 500,
+  "h": 375,
+  "autor": "Algirdas",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "seite": "https://commons.wikimedia.org/wiki/File:Nymphalis_polychloros.jpg"
+ },
+ "t:schiller": {
+  "datei": "Apatura_iris_Weinsberg_20080618_1.jpg",
+  "lokal": "t-schiller.jpg",
+  "b": 500,
+  "h": 333,
+  "autor": "Rosenzweig",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Apatura_iris_Weinsberg_20080618_1.jpg"
+ },
+ "t:kaisermantel": {
+  "datei": "Argynnis_paphia_Mitterbach_01.jpg",
+  "lokal": "t-kaisermantel.jpg",
+  "b": 500,
+  "h": 333,
+  "autor": "Uoaei1",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/4.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Argynnis_paphia_Mitterbach_01.jpg"
+ },
+ "t:aurorafalter": {
+  "datei": "Anthocharis-cardamines-280405-1.jpg",
+  "lokal": "t-aurorafalter.jpg",
+  "b": 500,
+  "h": 418,
+  "autor": "Michael H. Lemmer",
+  "lizenz": "CC BY-SA 2.5",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/2.5",
+  "seite": "https://commons.wikimedia.org/wiki/File:Anthocharis-cardamines-280405-1.jpg"
+ },
+ "t:admiral": {
+  "datei": "VanessaAtalanta_Closeup.jpg",
+  "lokal": "t-admiral.jpg",
+  "b": 500,
+  "h": 333,
+  "autor": "Christian Fischer",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/4.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:VanessaAtalanta_Closeup.jpg"
+ },
+ "t:distelfalter": {
+  "datei": "Distelfalter-JR-A40-613-2009-05-24.jpg",
+  "lokal": "t-distelfalter.jpg",
+  "b": 500,
+  "h": 334,
+  "autor": "Johannes Robalotoff",
+  "lizenz": "CC BY-SA 3.0 de",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "seite": "https://commons.wikimedia.org/wiki/File:Distelfalter-JR-A40-613-2009-05-24.jpg"
+ },
  "t:weinschwaermer": {
   "datei": "Deilephila_elpenor_04.jpg",
   "lokal": "t-weinschwaermer.jpg",
@@ -244,7 +934,7 @@
   "lokal": "t-rosenkaefer.jpg",
   "b": 500,
   "h": 357,
-  "autor": "siehe Dateiseite",
+  "autor": "Commons-Nutzer Factumquintus",
   "lizenz": "CC BY-SA 3.0",
   "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0/",
   "seite": "https://commons.wikimedia.org/wiki/File:Rosenk%C3%A4fer_Cetonia_aurata.jpg"
@@ -298,6 +988,486 @@
   "lizenz": "CC BY-SA 4.0",
   "lizenzlink": "https://creativecommons.org/licenses/by-sa/4.0",
   "seite": "https://commons.wikimedia.org/wiki/File:Heuschrecke-JR-T20-I11-2024-07-31.jpg"
+ },
+ "t:rauchschwalbe": {
+  "datei": "Rauchschwalbe_Hirundo_rustica.jpg",
+  "lokal": "t-rauchschwalbe.jpg",
+  "b": 500,
+  "h": 333,
+  "autor": "Andreas Trepte",
+  "lizenz": "CC BY-SA 2.5",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/2.5",
+  "seite": "https://commons.wikimedia.org/wiki/File:Rauchschwalbe_Hirundo_rustica.jpg"
+ },
+ "t:zwergfledermaus": {
+  "datei": "Pipistrellus_pipistrellus01.jpg",
+  "lokal": "t-zwergfledermaus.jpg",
+  "b": 500,
+  "h": 585,
+  "autor": "Commons-Nutzer Jeffdelonge",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "seite": "https://commons.wikimedia.org/wiki/File:Pipistrellus_pipistrellus01.jpg"
+ },
+ "t:wasserfledermaus": {
+  "datei": "XN_Myotis_daubentonii_157.jpg",
+  "lokal": "t-wasserfledermaus.jpg",
+  "b": 500,
+  "h": 354,
+  "autor": "Guido Gerding",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "seite": "https://commons.wikimedia.org/wiki/File:XN_Myotis_daubentonii_157.jpg"
+ },
+ "t:fransenfledermaus": {
+  "datei": "Fransenfledermaus.jpg",
+  "lokal": "t-fransenfledermaus.jpg",
+  "b": 500,
+  "h": 298,
+  "autor": "MissMhisi",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/4.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Fransenfledermaus.jpg"
+ },
+ "t:abendsegler": {
+  "datei": "Nyctalus_noctula.jpg",
+  "lokal": "t-abendsegler.jpg",
+  "b": 500,
+  "h": 667,
+  "autor": "Mnolf",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "seite": "https://commons.wikimedia.org/wiki/File:Nyctalus_noctula.jpg"
+ },
+ "p:silber": {
+  "datei": "Corynephorus_canescens_80318704.jpg",
+  "lokal": "p-silber.jpg",
+  "b": 500,
+  "h": 375,
+  "autor": "Alexis",
+  "lizenz": "CC BY 4.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by/4.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Corynephorus_canescens_80318704.jpg"
+ },
+ "p:segge": {
+  "datei": "CarexArenaria.jpg",
+  "lokal": "p-segge.jpg",
+  "b": 500,
+  "h": 728,
+  "autor": "Christian Fischer",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:CarexArenaria.jpg"
+ },
+ "p:thymian": {
+  "datei": "20150520Thymus_serpyllum4.jpg",
+  "lokal": "p-thymian.jpg",
+  "b": 500,
+  "h": 667,
+  "autor": "AnRo0002",
+  "lizenz": "CC0",
+  "lizenzlink": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "seite": "https://commons.wikimedia.org/wiki/File:20150520Thymus_serpyllum4.jpg"
+ },
+ "p:schwingel": {
+  "datei": "Festuca_ovina_kz01.jpg",
+  "lokal": "p-schwingel.jpg",
+  "b": 500,
+  "h": 750,
+  "autor": "Krzysztof Ziarnek, Kenraiz",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/4.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Festuca_ovina_kz01.jpg"
+ },
+ "p:reitgras": {
+  "datei": "CalamagrostisEpigejos2.jpg",
+  "lokal": "p-reitgras.jpg",
+  "b": 500,
+  "h": 700,
+  "autor": "Christian Fischer",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:CalamagrostisEpigejos2.jpg"
+ },
+ "p:skabiose": {
+  "datei": "Scabiosa_canescens_sl_1.jpg",
+  "lokal": "p-skabiose.jpg",
+  "b": 500,
+  "h": 375,
+  "autor": "Stefan.lefnaer",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Scabiosa_canescens_sl_1.jpg"
+ },
+ "p:fingerkraut": {
+  "datei": "Potentilla_alba_eF.jpg",
+  "lokal": "p-fingerkraut.jpg",
+  "b": 500,
+  "h": 355,
+  "autor": "Fornax at German Wikipedia",
+  "lizenz": "Public domain",
+  "lizenzlink": "",
+  "seite": "https://commons.wikimedia.org/wiki/File:Potentilla_alba_eF.jpg"
+ },
+ "p:calluna": {
+  "datei": "CallunaVulgaris.jpg",
+  "lokal": "p-calluna.jpg",
+  "b": 500,
+  "h": 427,
+  "autor": "Aqwis ( Aqwis )",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:CallunaVulgaris.jpg"
+ },
+ "p:ginster": {
+  "datei": "Cytisus_scoparius3.jpg",
+  "lokal": "p-ginster.jpg",
+  "b": 500,
+  "h": 375,
+  "autor": "Commons-Nutzer MPF",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "seite": "https://commons.wikimedia.org/wiki/File:Cytisus_scoparius3.jpg"
+ },
+ "p:birke": {
+  "datei": "Chmielno_brzoza.jpg",
+  "lokal": "p-birke.jpg",
+  "b": 500,
+  "h": 667,
+  "autor": "Andrzej Otrębski",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Chmielno_brzoza.jpg"
+ },
+ "p:espe": {
+  "datei": "Populus_tremula_004.jpg",
+  "lokal": "p-espe.jpg",
+  "b": 500,
+  "h": 667,
+  "autor": "Willow",
+  "lizenz": "CC BY-SA 2.5",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/2.5",
+  "seite": "https://commons.wikimedia.org/wiki/File:Populus_tremula_004.jpg"
+ },
+ "p:prunus": {
+  "datei": "Amerikaanse_vogelkers_vruchten_(1)_Prunus_serotina.jpg",
+  "lokal": "p-prunus.jpg",
+  "b": 500,
+  "h": 667,
+  "autor": "Rasbak",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "seite": "https://commons.wikimedia.org/wiki/File:Amerikaanse_vogelkers_vruchten_(1)_Prunus_serotina.jpg"
+ },
+ "p:robinie": {
+  "datei": "Robina9146.JPG",
+  "lokal": "p-robinie.jpg",
+  "b": 500,
+  "h": 668,
+  "autor": "Pollinator",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "seite": "https://commons.wikimedia.org/wiki/File:Robina9146.JPG"
+ },
+ "p:eiche": {
+  "datei": "Stieleiche_Quercus_robur_Tegelbergstraße_33_Muenchen-1.jpg",
+  "lokal": "p-eiche.jpg",
+  "b": 500,
+  "h": 403,
+  "autor": "Rufus46",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Stieleiche_Quercus_robur_Tegelbergstra%C3%9Fe_33_Muenchen-1.jpg"
+ },
+ "p:kiefer": {
+  "datei": "Waldkiefer_-_Pinus_sylvestris_2.jpg",
+  "lokal": "p-kiefer.jpg",
+  "b": 500,
+  "h": 413,
+  "autor": "Sciencia58",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/4.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Waldkiefer_-_Pinus_sylvestris_2.jpg"
+ },
+ "p:schmiele": {
+  "datei": "Avenella_flexuosa_subsp._flexuosa_sl5.jpg",
+  "lokal": "p-schmiele.jpg",
+  "b": 500,
+  "h": 667,
+  "autor": "Stefan.lefnaer",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/4.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Avenella_flexuosa_subsp._flexuosa_sl5.jpg"
+ },
+ "p:schilf": {
+  "datei": "Phragmites_australis_sl2.jpg",
+  "lokal": "p-schilf.jpg",
+  "b": 500,
+  "h": 667,
+  "autor": "Stefan.lefnaer",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/4.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Phragmites_australis_sl2.jpg"
+ },
+ "p:knaben": {
+  "datei": "Anacamptis_palustris.jpg",
+  "lokal": "p-knaben.jpg",
+  "b": 500,
+  "h": 904,
+  "autor": "Franz Xaver",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "seite": "https://commons.wikimedia.org/wiki/File:Anacamptis_palustris.jpg"
+ },
+ "p:enzian": {
+  "datei": "Gentiana_pneumonanthe_korseby.jpeg",
+  "lokal": "p-enzian.jpg",
+  "b": 500,
+  "h": 667,
+  "autor": "Kristian Peters -- Fabelfroh 08:59, 17 August 2007 (UTC)",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "seite": "https://commons.wikimedia.org/wiki/File:Gentiana_pneumonanthe_korseby.jpeg"
+ },
+ "p:moose": {
+  "datei": "Sphagnum_squarrosum_141006.jpg",
+  "lokal": "p-moose.jpg",
+  "b": 500,
+  "h": 375,
+  "autor": "Bernd Haynold",
+  "lizenz": "CC BY 2.5",
+  "lizenzlink": "https://creativecommons.org/licenses/by/2.5",
+  "seite": "https://commons.wikimedia.org/wiki/File:Sphagnum_squarrosum_141006.jpg"
+ },
+ "p:erle": {
+  "datei": "Schwarzerle_nahe_dem_Aubach_in_Reichshof.jpg",
+  "lokal": "p-erle.jpg",
+  "b": 500,
+  "h": 667,
+  "autor": "Gerthorst78",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/4.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Schwarzerle_nahe_dem_Aubach_in_Reichshof.jpg"
+ },
+ "p:holunder": {
+  "datei": "Sambucus_nigra_004.jpg",
+  "lokal": "p-holunder.jpg",
+  "b": 500,
+  "h": 375,
+  "autor": "Willow",
+  "lizenz": "CC BY 2.5",
+  "lizenzlink": "https://creativecommons.org/licenses/by/2.5",
+  "seite": "https://commons.wikimedia.org/wiki/File:Sambucus_nigra_004.jpg"
+ },
+ "p:weissdorn": {
+  "datei": "Crataegus_monogyna_-_Common_hawthorn.jpg",
+  "lokal": "p-weissdorn.jpg",
+  "b": 500,
+  "h": 354,
+  "autor": "Commons-Nutzer EugeneZelenko",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "seite": "https://commons.wikimedia.org/wiki/File:Crataegus_monogyna_-_Common_hawthorn.jpg"
+ },
+ "p:weide": {
+  "datei": "Grauwe_wilg_(Salix_cinerea).JPG",
+  "lokal": "p-weide.jpg",
+  "b": 500,
+  "h": 375,
+  "autor": "Rasbak",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "seite": "https://commons.wikimedia.org/wiki/File:Grauwe_wilg_(Salix_cinerea).JPG"
+ },
+ "p:rose": {
+  "datei": "Rosa_canina_6.JPG",
+  "lokal": "p-rose.jpg",
+  "b": 500,
+  "h": 375,
+  "autor": "Sakurai Midori",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "seite": "https://commons.wikimedia.org/wiki/File:Rosa_canina_6.JPG"
+ },
+ "p:brombeere": {
+  "datei": "Brombeere_0815-23.jpg",
+  "lokal": "p-brombeere.jpg",
+  "b": 500,
+  "h": 320,
+  "autor": "Sven Teschke",
+  "lizenz": "CC BY-SA 3.0 de",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "seite": "https://commons.wikimedia.org/wiki/File:Brombeere_0815-23.jpg"
+ },
+ "p:farn": {
+  "datei": "Unknown_004.jpg",
+  "lokal": "p-farn.jpg",
+  "b": 500,
+  "h": 375,
+  "autor": "Willow",
+  "lizenz": "CC BY 2.5",
+  "lizenzlink": "https://creativecommons.org/licenses/by/2.5",
+  "seite": "https://commons.wikimedia.org/wiki/File:Unknown_004.jpg"
+ },
+ "p:koenigskerze": {
+  "datei": "Great_Mullein_(Verbascum_thapsus)_-_geograph.org.uk_-_1471894.jpg",
+  "lokal": "p-koenigskerze.jpg",
+  "b": 500,
+  "h": 667,
+  "autor": "Lairich Rig",
+  "lizenz": "CC BY-SA 2.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/2.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Great_Mullein_(Verbascum_thapsus)_-_geograph.org.uk_-_1471894.jpg"
+ },
+ "p:natternkopf": {
+  "datei": "Echium_vulgare_helgoland01.jpg",
+  "lokal": "p-natternkopf.jpg",
+  "b": 500,
+  "h": 733,
+  "autor": "Please report references to kulac gmx.at .",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "seite": "https://commons.wikimedia.org/wiki/File:Echium_vulgare_helgoland01.jpg"
+ },
+ "p:strohblume": {
+  "datei": "Helichrysum_arenarium.jpg",
+  "lokal": "p-strohblume.jpg",
+  "b": 500,
+  "h": 667,
+  "autor": "Commons-Nutzer Fornax",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "seite": "https://commons.wikimedia.org/wiki/File:Helichrysum_arenarium.jpg"
+ },
+ "p:weidenroeschen": {
+  "datei": "Maitohorsma_(Epilobium_angustifolium).JPG",
+  "lokal": "p-weidenroeschen.jpg",
+  "b": 500,
+  "h": 1113,
+  "autor": "kallerna",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Maitohorsma_(Epilobium_angustifolium).JPG"
+ },
+ "p:goldrute": {
+  "datei": "Solidago_virgaurea09.jpg",
+  "lokal": "p-goldrute.jpg",
+  "b": 500,
+  "h": 667,
+  "autor": "Commons-Nutzer Stef1432",
+  "lizenz": "GPL",
+  "lizenzlink": "https://www.gnu.org/licenses/gpl.html",
+  "seite": "https://commons.wikimedia.org/wiki/File:Solidago_virgaurea09.jpg"
+ },
+ "p:schaumkraut": {
+  "datei": "Cardamine_pratensis_in_Wildbad_07.jpg",
+  "lokal": "p-schaumkraut.jpg",
+  "b": 500,
+  "h": 333,
+  "autor": "J. Patrick Fischer",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/4.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Cardamine_pratensis_in_Wildbad_07.jpg"
+ },
+ "p:moehre": {
+  "datei": "Daucus_carotaA.jpg",
+  "lokal": "p-moehre.jpg",
+  "b": 500,
+  "h": 336,
+  "autor": "Christian Fischer",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "seite": "https://commons.wikimedia.org/wiki/File:Daucus_carotaA.jpg"
+ },
+ "p:totholz": {
+  "datei": "LSG_Scharpenacken-14.10.2015.JPG",
+  "lokal": "p-totholz.jpg",
+  "b": 500,
+  "h": 374,
+  "autor": "Fährtenleser",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:LSG_Scharpenacken-14.10.2015.JPG"
+ },
+ "p:grasnelke": {
+  "datei": "Armeria_maritima_(plants).jpg",
+  "lokal": "p-grasnelke.jpg",
+  "b": 500,
+  "h": 375,
+  "autor": "© Hans Hillewaert",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Armeria_maritima_(plants).jpg"
+ },
+ "p:heidenelke": {
+  "datei": "0_Dianthus_deltoides_alpinus_-_Yvoire.JPG",
+  "lokal": "p-heidenelke.jpg",
+  "b": 500,
+  "h": 333,
+  "autor": "Jean-Pol GRANDMONT",
+  "lizenz": "CC BY 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by/3.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:0_Dianthus_deltoides_alpinus_-_Yvoire.JPG"
+ },
+ "p:sandgloeckchen": {
+  "datei": "JasioneMontana.jpg",
+  "lokal": "p-sandgloeckchen.jpg",
+  "b": 500,
+  "h": 751,
+  "autor": "Christian Fischer",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:JasioneMontana.jpg"
+ },
+ "p:glockenblume": {
+  "datei": "Campanula_rotundifolia_W.jpg",
+  "lokal": "p-glockenblume.jpg",
+  "b": 500,
+  "h": 638,
+  "autor": "Fornax",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Campanula_rotundifolia_W.jpg"
+ },
+ "p:labkraut": {
+  "datei": "Galium_verum_01.jpg",
+  "lokal": "p-labkraut.jpg",
+  "b": 500,
+  "h": 375,
+  "autor": "Bjoertvedt",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Galium_verum_01.jpg"
+ },
+ "p:flockenblume": {
+  "datei": "Centaurea_jacea_01.JPG",
+  "lokal": "p-flockenblume.jpg",
+  "b": 500,
+  "h": 375,
+  "autor": "Uoaei1",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Centaurea_jacea_01.JPG"
+ },
+ "p:witwenblume": {
+  "datei": "Knautia_arvensis_inflorescence_(top_view)_-_Keila.jpg",
+  "lokal": "p-witwenblume.jpg",
+  "b": 500,
+  "h": 400,
+  "autor": "Ivar Leidus",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/4.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Knautia_arvensis_inflorescence_(top_view)_-_Keila.jpg"
+ },
+ "p:johanniskraut": {
+  "datei": "Hypericum_perforatum_Dziurawiec_zwyczajny_2020-07-12_02.jpg",
+  "lokal": "p-johanniskraut.jpg",
+  "b": 500,
+  "h": 667,
+  "autor": "Agnieszka Kwiecień, Nova",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/4.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Hypericum_perforatum_Dziurawiec_zwyczajny_2020-07-12_02.jpg"
  },
  "p:wiesensalbei": {
   "datei": "Salvia_pratensis_LC0340.jpg",
@@ -374,7 +1544,7 @@
   "lokal": "p-graslilie.jpg",
   "b": 500,
   "h": 667,
-  "autor": "siehe Dateiseite",
+  "autor": "Commons-Nutzer Radomil",
   "lizenz": "CC BY-SA 3.0",
   "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0/",
   "seite": "https://commons.wikimedia.org/wiki/File:Pajecznica_liliowata_Anthericum_lilago3.jpg"
@@ -398,5 +1568,355 @@
   "lizenz": "CC BY-SA 3.0",
   "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0/",
   "seite": "https://commons.wikimedia.org/wiki/File:XN_Lychnis_flos_cuculi.jpg"
+ },
+ "p:blutweiderich": {
+  "datei": "Lythrum_salicaria_-_Blutweiderich_0507241.jpg",
+  "lokal": "p-blutweiderich.jpg",
+  "b": 500,
+  "h": 375,
+  "autor": "BS Thurner Hof",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "seite": "https://commons.wikimedia.org/wiki/File:Lythrum_salicaria_-_Blutweiderich_0507241.jpg"
+ },
+ "p:maedesuess": {
+  "datei": "FilipendulaUlmaria.jpg",
+  "lokal": "p-maedesuess.jpg",
+  "b": 500,
+  "h": 766,
+  "autor": "Christian Fischer",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:FilipendulaUlmaria.jpg"
+ },
+ "p:knabenkraut": {
+  "datei": "Dactylorhiza_majalis_LC0269.jpg",
+  "lokal": "p-knabenkraut.jpg",
+  "b": 500,
+  "h": 750,
+  "autor": "Jörg Hempel",
+  "lizenz": "CC BY-SA 3.0 de",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "seite": "https://commons.wikimedia.org/wiki/File:Dactylorhiza_majalis_LC0269.jpg"
+ },
+ "p:herzblatt": {
+  "datei": "Parnassia_palustris_030905.jpg",
+  "lokal": "p-herzblatt.jpg",
+  "b": 500,
+  "h": 760,
+  "autor": "Bernd Haynold",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "seite": "https://commons.wikimedia.org/wiki/File:Parnassia_palustris_030905.jpg"
+ },
+ "p:sonnentau": {
+  "datei": "Drosera_rotundifolia_130405.jpg",
+  "lokal": "p-sonnentau.jpg",
+  "b": 500,
+  "h": 375,
+  "autor": "Commons-Nutzer BerndH",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "seite": "https://commons.wikimedia.org/wiki/File:Drosera_rotundifolia_130405.jpg"
+ },
+ "p:vergissmeinnicht": {
+  "datei": "Myosotis_scorpioides2.jpg",
+  "lokal": "p-vergissmeinnicht.jpg",
+  "b": 500,
+  "h": 667,
+  "autor": "I, KENPEI",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "seite": "https://commons.wikimedia.org/wiki/File:Myosotis_scorpioides2.jpg"
+ },
+ "p:prachtnelke": {
+  "datei": "Dianthus_superbus-01-Kaernten-2008-Thomas_Huntke.jpg",
+  "lokal": "p-prachtnelke.jpg",
+  "b": 500,
+  "h": 667,
+  "autor": "Thomas Huntke, Germany (der Uploader) http://www.huntke.de",
+  "lizenz": "CC BY-SA 3.0 de",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "seite": "https://commons.wikimedia.org/wiki/File:Dianthus_superbus-01-Kaernten-2008-Thomas_Huntke.jpg"
+ },
+ "p:teufelsabbiss": {
+  "datei": "SuccisaPratensis2.jpg",
+  "lokal": "p-teufelsabbiss.jpg",
+  "b": 500,
+  "h": 376,
+  "autor": "Christian Fischer",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:SuccisaPratensis2.jpg"
+ },
+ "p:veilchen": {
+  "datei": "Viola_riviniana_LC0018.jpg",
+  "lokal": "p-veilchen.jpg",
+  "b": 500,
+  "h": 405,
+  "autor": "Jörg Hempel",
+  "lizenz": "CC BY-SA 3.0 de",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "seite": "https://commons.wikimedia.org/wiki/File:Viola_riviniana_LC0018.jpg"
+ },
+ "p:schlehe": {
+  "datei": "Schlehdorn_(Prunus_spinosa)_Nationalpark_Donau-Auen_Orth_an_der_Donau_2012_c.jpg",
+  "lokal": "p-schlehe.jpg",
+  "b": 500,
+  "h": 333,
+  "autor": "Manfred Werner/Tsui - CC by-sa 3.0",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Schlehdorn_(Prunus_spinosa)_Nationalpark_Donau-Auen_Orth_an_der_Donau_2012_c.jpg"
+ },
+ "p:eberesche": {
+  "datei": "Sorbus_aucuparia_on_Y_Garn.jpg",
+  "lokal": "p-eberesche.jpg",
+  "b": 500,
+  "h": 522,
+  "autor": "Velela",
+  "lizenz": "CC BY-SA 2.5",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/2.5",
+  "seite": "https://commons.wikimedia.org/wiki/File:Sorbus_aucuparia_on_Y_Garn.jpg"
+ },
+ "p:faulbaum": {
+  "datei": "Rhamnus_frangula_03_ies.jpg",
+  "lokal": "p-faulbaum.jpg",
+  "b": 500,
+  "h": 438,
+  "autor": "Frank Vincentz",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "seite": "https://commons.wikimedia.org/wiki/File:Rhamnus_frangula_03_ies.jpg"
+ },
+ "m:triops": {
+  "datei": "Triops_cancriformis_spain_green_03.jpg",
+  "lokal": "m-triops.jpg",
+  "b": 500,
+  "h": 281,
+  "autor": "Dat doris",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/4.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Triops_cancriformis_spain_green_03.jpg"
+ },
+ "m:branchipus": {
+  "datei": "Branchipus-schaefferi.jpg",
+  "lokal": "m-branchipus.jpg",
+  "b": 500,
+  "h": 368,
+  "autor": "Dr.Rankenstein",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Branchipus-schaefferi.jpg"
+ },
+ "m:wasserfloh": {
+  "datei": "Daphnia_spec.jpg",
+  "lokal": "m-wasserfloh.jpg",
+  "b": 500,
+  "h": 280,
+  "autor": "The original uploader was Mike Krüger at German Wikipedia .",
+  "lizenz": "CC BY 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by/3.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Daphnia_spec.jpg"
+ },
+ "m:huepferling": {
+  "datei": "Freshwater_copepod.jpg",
+  "lokal": "m-huepferling.jpg",
+  "b": 500,
+  "h": 375,
+  "autor": "Biosciences Imaging Group, Southampton University/Wellcome Trust Medical Photographic Library",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/4.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Freshwater_copepod.jpg"
+ },
+ "m:dauerei": {
+  "datei": "Triops_Cancriformis_eier2.jpg",
+  "lokal": "m-dauerei.jpg",
+  "b": 500,
+  "h": 375,
+  "autor": "Dat doris",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/4.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Triops_Cancriformis_eier2.jpg"
+ },
+ "m:ameisenloewe": {
+  "datei": "Antlion_larva_20110508_183604_4984_stack3.jpg",
+  "lokal": "m-ameisenloewe.jpg",
+  "b": 500,
+  "h": 331,
+  "autor": "Gilles San Martin",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Antlion_larva_20110508_183604_4984_stack3.jpg"
+ },
+ "m:ameise": {
+  "datei": "Lasius_niger_03.JPG",
+  "lokal": "m-ameise.jpg",
+  "b": 500,
+  "h": 375,
+  "autor": "AfroBrazilian",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/4.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Lasius_niger_03.JPG"
+ },
+ "m:roehrenspinne": {
+  "datei": "Eresus_kollari_male_Kéleshalom,_Hungary.jpg",
+  "lokal": "m-roehrenspinne.jpg",
+  "b": 500,
+  "h": 373,
+  "autor": "Gábor Kovács, István Prazsák, János Eichardt, Gábor Vári, Henrik Gyurkovics",
+  "lizenz": "CC BY 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by/3.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Eresus_kollari_male_K%C3%A9leshalom,_Hungary.jpg"
+ },
+ "m:baertierchen": {
+  "datei": "SEM_image_of_Milnesium_tardigradum_in_active_state_-_journal.pone.0045682.g001-2.png",
+  "lokal": "m-baertierchen.png",
+  "b": 500,
+  "h": 383,
+  "autor": "Schokraie E, Warnken U, Hotz-Wagenblatt A, Grohme MA, Hengherr S, et al. (2012)",
+  "lizenz": "CC BY 2.5",
+  "lizenzlink": "https://creativecommons.org/licenses/by/2.5",
+  "seite": "https://commons.wikimedia.org/wiki/File:SEM_image_of_Milnesium_tardigradum_in_active_state_-_journal.pone.0045682.g001-2.png"
+ },
+ "m:raedertierchen": {
+  "datei": "Keratella_cochlearis.jpg",
+  "lokal": "m-raedertierchen.jpg",
+  "b": 500,
+  "h": 494,
+  "autor": "Treinisch at German Wikipedia",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Keratella_cochlearis.jpg"
+ },
+ "m:fadenwurm": {
+  "datei": "Adult_Caenorhabditis_elegans.jpg",
+  "lokal": "m-fadenwurm.jpg",
+  "b": 500,
+  "h": 164,
+  "autor": "The original uploader was Kbradnam at English Wikipedia . ( Original text: Zeynep F. Altun, Editor of www.wormatlas.org ",
+  "lizenz": "CC BY-SA 2.5",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/2.5",
+  "seite": "https://commons.wikimedia.org/wiki/File:Adult_Caenorhabditis_elegans.jpg"
+ },
+ "m:hornmilbe": {
+  "datei": "Phthiracarid.jpg",
+  "lokal": "m-hornmilbe.jpg",
+  "b": 500,
+  "h": 374,
+  "autor": "S.E. Thorpe",
+  "lizenz": "Public domain",
+  "lizenzlink": "",
+  "seite": "https://commons.wikimedia.org/wiki/File:Phthiracarid.jpg"
+ },
+ "m:dungkaefer": {
+  "datei": "Aphodius_fimetarius_-_inat_44960459.jpg",
+  "lokal": "m-dungkaefer.jpg",
+  "b": 500,
+  "h": 333,
+  "autor": "Tina Ellegaard Poulsen Depicted place: Seest ( 55°29′10″N 9°25′04″E ﻿ / ﻿ 55.4861650141°N 9.4176606522°E ﻿ / 55.48616501",
+  "lizenz": "CC BY 4.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by/4.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Aphodius_fimetarius_-_inat_44960459.jpg"
+ },
+ "m:dungfliege": {
+  "datei": "Scatophaga.stercoraria.6983.jpg",
+  "lokal": "m-dungfliege.jpg",
+  "b": 500,
+  "h": 333,
+  "autor": "Olei",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "seite": "https://commons.wikimedia.org/wiki/File:Scatophaga.stercoraria.6983.jpg"
+ },
+ "m:pillenwerfer": {
+  "datei": "Pilobolus_sporangia_in_close_view.jpg",
+  "lokal": "m-pillenwerfer.jpg",
+  "b": 500,
+  "h": 400,
+  "autor": "billyd",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Pilobolus_sporangia_in_close_view.jpg"
+ },
+ "m:springschwanz": {
+  "datei": "Isotomurus_palustris.jpg",
+  "lokal": "m-springschwanz.jpg",
+  "b": 500,
+  "h": 419,
+  "autor": "Lucarelli",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Isotomurus_palustris.jpg"
+ },
+ "m:kellerassel": {
+  "datei": "Porcellio_scaber_180421322.jpg",
+  "lokal": "m-kellerassel.jpg",
+  "b": 500,
+  "h": 750,
+  "autor": "Alexis Lours",
+  "lizenz": "CC BY 4.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by/4.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Porcellio_scaber_180421322.jpg"
+ },
+ "m:pseudoskorpion": {
+  "datei": "CheliferCancroides2.jpg",
+  "lokal": "m-pseudoskorpion.jpg",
+  "b": 500,
+  "h": 399,
+  "autor": "Christian Fischer",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:CheliferCancroides2.jpg"
+ },
+ "m:schleimpilz": {
+  "datei": "Fuligo_septica_-_Gelbe_Lohblüte_-_Hexenbutter_-_01.jpg",
+  "lokal": "m-schleimpilz.jpg",
+  "b": 500,
+  "h": 334,
+  "autor": "Norbert Nagel",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Fuligo_septica_-_Gelbe_Lohbl%C3%BCte_-_Hexenbutter_-_01.jpg"
+ },
+ "m:pantoffeltierchen": {
+  "datei": "Paramecium_caudatum_(Light_Microscope).jpg",
+  "lokal": "m-pantoffeltierchen.jpg",
+  "b": 500,
+  "h": 322,
+  "autor": "Fritzmann2002",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/4.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Paramecium_caudatum_(Light_Microscope).jpg"
+ },
+ "m:kugelalge": {
+  "datei": "Mikrofoto.de-volvox-8.jpg",
+  "lokal": "m-kugelalge.jpg",
+  "b": 500,
+  "h": 334,
+  "autor": "Frank Fox",
+  "lizenz": "CC BY-SA 3.0 de",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "seite": "https://commons.wikimedia.org/wiki/File:Mikrofoto.de-volvox-8.jpg"
+ },
+ "m:glockentierchen": {
+  "datei": "Mikrofoto.de-Glockentierchen-1.jpg",
+  "lokal": "m-glockentierchen.jpg",
+  "b": 500,
+  "h": 334,
+  "autor": "Frank Fox",
+  "lizenz": "CC BY-SA 3.0 de",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "seite": "https://commons.wikimedia.org/wiki/File:Mikrofoto.de-Glockentierchen-1.jpg"
+ },
+ "m:kieselalge": {
+  "datei": "Diatoms_through_the_microscope.jpg",
+  "lokal": "m-kieselalge.jpg",
+  "b": 500,
+  "h": 329,
+  "autor": "Prof. Gordon T. Taylor, Stony Brook University",
+  "lizenz": "Public domain",
+  "lizenzlink": "",
+  "seite": "https://commons.wikimedia.org/wiki/File:Diatoms_through_the_microscope.jpg"
  }
 }

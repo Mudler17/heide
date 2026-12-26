@@ -28,7 +28,7 @@ const dorfHier=()=>dorfDa()&&cam.pt&&cam.pt.k==='ferbitz';
 /* Ein Bild aus einem Jahr: Landschaft umstellen, einmal zeichnen, abfotografieren, alles zurück */
 function zfBild(j){if(zf.B[j])return zf.B[j];const M=mode,Y=hy,Z=ZT,mg=G&&[G.m,G.snow],sp=j==='spiel',vp=cam.vp;zf.bau=1;const T0=performance.now();
  try{if(sp){G.m=7;G.snow=0}else{mode='hist';hy=j;ZT={y:j,m:7,d:12,h:12}}applyScene(1);if(sp){scene.sun=scene.hr=scene.cl=null;scene.fall='';scene.m=7.35;luft({neb:0,reif:0,gew:0,fern:0,fr:0},0)}
-  scene.cl=.3;tKey='';treeAt=0;iT.n=0;doTrees(1);/* Unten liegt das Textfeld: Horizont so weit anheben, dass die Landschaft frei bleibt */if(cam.mode==='view')cam.vp-=Math.atan((innerWidth<600?.31:.23)*2*Math.tan(cam.fov*Math.PI/360));const a=[rgN,shN,iA.n];rgN=shN=iA.n=0;draw(T0);
+  scene.cl=.3;tKey='';treeAt=0;iT.n=0;doTrees(1);/* Unten liegt das Textfeld: Horizont so weit anheben, dass die Landschaft frei bleibt */if(cam.mode==='view')cam.vp-=Math.atan((innerWidth<600?.31:.23)*2*Math.tan(cam.fov*Math.PI/360));const a=[rgN,shN,iA.n];rgN=shN=iA.n=0;t3Leer();draw(T0);
   const s=Math.min(1,Math.sqrt(1.8e6/(cv.width*cv.height))),c=document.createElement('canvas');c.width=Math.round(cv.width*s);c.height=Math.round(cv.height*s);c.getContext('2d').drawImage(cv,0,0,c.width,c.height);[rgN,shN,iA.n]=a;
   zf.B[j]={c,w:zfWerte(curV),ms:performance.now()-T0}}
  finally{cam.vp=vp;mode=M;hy=Y;ZT=Z;if(sp){G.m=mg[0];G.snow=mg[1]}applyScene(1);tKey='';treeAt=0;iT.n=0;doTrees(1);zf.bau=0;dirty=1}return zf.B[j]}

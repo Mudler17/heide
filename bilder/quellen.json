@@ -1,0 +1,402 @@
+{
+ "t:wisent": {
+  "datei": "Bison_bonasus_(Linnaeus_1758).jpg",
+  "lokal": "t-wisent.jpg",
+  "b": 500,
+  "h": 329,
+  "autor": "Michael Gäbler",
+  "lizenz": "CC BY 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by/3.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Bison_bonasus_(Linnaeus_1758).jpg"
+ },
+ "t:pferd": {
+  "datei": "Equus_przewalskii_Shinjang.jpg",
+  "lokal": "t-pferd.jpg",
+  "b": 500,
+  "h": 366,
+  "autor": "Srr",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Equus_przewalskii_Shinjang.jpg"
+ },
+ "t:hirsch": {
+  "datei": "Cervus_elaphus_Luc_Viatour_6.jpg",
+  "lokal": "t-hirsch.jpg",
+  "b": 500,
+  "h": 333,
+  "autor": "Lviatour",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Cervus_elaphus_Luc_Viatour_6.jpg"
+ },
+ "t:wolf": {
+  "datei": "Eurasian_wolf_2.jpg",
+  "lokal": "t-wolf.jpg",
+  "b": 500,
+  "h": 387,
+  "autor": "User:Mas3cf",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/4.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Eurasian_wolf_2.jpg"
+ },
+ "t:otter": {
+  "datei": "Fischotter,_Lutra_Lutra.JPG",
+  "lokal": "t-otter.jpg",
+  "b": 500,
+  "h": 274,
+  "autor": "Bernard Landgraf",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "seite": "https://commons.wikimedia.org/wiki/File:Fischotter,_Lutra_Lutra.JPG"
+ },
+ "t:biber": {
+  "datei": "Beaver_pho34.jpg",
+  "lokal": "t-biber.jpg",
+  "b": 500,
+  "h": 390,
+  "autor": "Per Harald Olsen",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "seite": "https://commons.wikimedia.org/wiki/File:Beaver_pho34.jpg"
+ },
+ "t:damwild": {
+  "datei": "Fallow_deer_in_field_(cropped).jpg",
+  "lokal": "t-damwild.jpg",
+  "b": 500,
+  "h": 370,
+  "autor": "Johann-Nikolaus Andreae",
+  "lizenz": "CC BY-SA 2.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/2.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Fallow_deer_in_field_(cropped).jpg"
+ },
+ "t:wiedehopf": {
+  "datei": "Upupa_in_posa.jpg",
+  "lokal": "t-wiedehopf.jpg",
+  "b": 500,
+  "h": 750,
+  "autor": "Pamyd85",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/4.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Upupa_in_posa.jpg"
+ },
+ "t:kranich": {
+  "datei": "Common_crane_grus_grus.jpg",
+  "lokal": "t-kranich.jpg",
+  "b": 500,
+  "h": 500,
+  "autor": "Andreas Trepte",
+  "lizenz": "CC BY-SA 2.5",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/2.5",
+  "seite": "https://commons.wikimedia.org/wiki/File:Common_crane_grus_grus.jpg"
+ },
+ "t:seeadler": {
+  "datei": "White-tailed-eagle.jpg",
+  "lokal": "t-seeadler.jpg",
+  "b": 500,
+  "h": 454,
+  "autor": "Yathin sk",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:White-tailed-eagle.jpg"
+ },
+ "t:fuchs": {
+  "datei": "Vulpes_vulpes_1_(Martin_Mecnarowski).jpg",
+  "lokal": "t-fuchs.jpg",
+  "b": 500,
+  "h": 332,
+  "autor": "Martin Mecnarowski ( http://www.photomecan.eu/ )",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "seite": "https://commons.wikimedia.org/wiki/File:Vulpes_vulpes_1_(Martin_Mecnarowski).jpg"
+ },
+ "t:hase": {
+  "datei": "Lepus_EM115247_(27783674376).jpg",
+  "lokal": "t-hase.jpg",
+  "b": 500,
+  "h": 375,
+  "autor": "Bengt Nyman from Vaxholm, Sweden",
+  "lizenz": "CC BY 2.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by/2.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Lepus_EM115247_(27783674376).jpg"
+ },
+ "t:rabe": {
+  "datei": "Wildpark_Eekholt_(01)_(19635856383).jpg",
+  "lokal": "t-rabe.jpg",
+  "b": 500,
+  "h": 351,
+  "autor": "Rüdiger Stehn from Kiel, Deutschland",
+  "lizenz": "CC BY-SA 2.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/2.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Wildpark_Eekholt_(01)_(19635856383).jpg"
+ },
+ "t:specht": {
+  "datei": "Большая_пёстрая_дятлиха,_Усынинская_поляна.jpg",
+  "lokal": "t-specht.jpg",
+  "b": 500,
+  "h": 693,
+  "autor": "Dion Art",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/4.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%B0%D1%8F_%D0%BF%D1%91%D1%81%D1%82%D1%80%D0%B0%D1%8F_%D0%B4%D1%8F%D1%82%D0%BB%D0%B8%D1%85%D0%B0,_%D0%A3%D1%81%D1%8B%D0%BD%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%BF%D0%BE%D0%BB%D1%8F%D0%BD%D0%B0.jpg"
+ },
+ "t:haeher": {
+  "datei": "Eichelhäher_im_Gebüsch.jpg",
+  "lokal": "t-haeher.jpg",
+  "b": 500,
+  "h": 375,
+  "autor": "Markus Beck",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/4.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Eichelh%C3%A4her_im_Geb%C3%BCsch.jpg"
+ },
+ "t:meise": {
+  "datei": "Parus_major_Luc_Viatour.jpg",
+  "lokal": "t-meise.jpg",
+  "b": 500,
+  "h": 333,
+  "autor": "Luc Viatour from Bruxelles, Belgique",
+  "lizenz": "CC BY-SA 2.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/2.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Parus_major_Luc_Viatour.jpg"
+ },
+ "t:bussard": {
+  "datei": "Buteo_Buteo.jpg",
+  "lokal": "t-bussard.jpg",
+  "b": 500,
+  "h": 625,
+  "autor": "Morbakka",
+  "lizenz": "CC BY 4.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by/4.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Buteo_Buteo.jpg"
+ },
+ "t:kornweihe": {
+  "datei": "Wow2_filtered.jpg",
+  "lokal": "t-kornweihe.jpg",
+  "b": 500,
+  "h": 580,
+  "autor": "Kositoes",
+  "lizenz": "Public domain",
+  "lizenzlink": "",
+  "seite": "https://commons.wikimedia.org/wiki/File:Wow2_filtered.jpg"
+ },
+ "t:kauz": {
+  "datei": "Waldkauz-Strix_aluco.jpg",
+  "lokal": "t-kauz.jpg",
+  "b": 500,
+  "h": 333,
+  "autor": "Andreas Trepte",
+  "lizenz": "CC BY-SA 2.5",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/2.5",
+  "seite": "https://commons.wikimedia.org/wiki/File:Waldkauz-Strix_aluco.jpg"
+ },
+ "t:kuckuck": {
+  "datei": "Kägu_õunapuul.jpg",
+  "lokal": "t-kuckuck.jpg",
+  "b": 500,
+  "h": 714,
+  "autor": "Locaguapa",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:K%C3%A4gu_%C3%B5unapuul.jpg"
+ },
+ "t:weinschwaermer": {
+  "datei": "Deilephila_elpenor_04.jpg",
+  "lokal": "t-weinschwaermer.jpg",
+  "b": 500,
+  "h": 389,
+  "autor": "jean pierre Hamon (14)",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Deilephila_elpenor_04.jpg"
+ },
+ "t:hornisse": {
+  "datei": "Vespa_crabro_80708.jpg",
+  "lokal": "t-hornisse.jpg",
+  "b": 500,
+  "h": 357,
+  "autor": "Accipiter (R. Altenkamp, Berlin)",
+  "lizenz": "CC BY 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by/3.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Vespa_crabro_80708.jpg"
+ },
+ "t:holzbiene": {
+  "datei": "Xylocopa_January_2008-3.jpg",
+  "lokal": "t-holzbiene.jpg",
+  "b": 500,
+  "h": 398,
+  "autor": "Alvesgaspar",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Xylocopa_January_2008-3.jpg"
+ },
+ "t:erdhummel": {
+  "datei": "Bombus_terrestris_-_Tilia_cordata_-_Keila-crop.jpg",
+  "lokal": "t-erdhummel.jpg",
+  "b": 500,
+  "h": 666,
+  "autor": "Ivar Leidus",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/4.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Bombus_terrestris_-_Tilia_cordata_-_Keila-crop.jpg"
+ },
+ "t:rosenkaefer": {
+  "datei": "Rosenkäfer_Cetonia_aurata.jpg",
+  "lokal": "t-rosenkaefer.jpg",
+  "b": 500,
+  "h": 357,
+  "autor": "siehe Dateiseite",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "seite": "https://commons.wikimedia.org/wiki/File:Rosenk%C3%A4fer_Cetonia_aurata.jpg"
+ },
+ "t:prachtlibelle": {
+  "datei": "♂_Gebänderte_Prachtlibelle_Calopteryx_splendens_4.JPG",
+  "lokal": "t-prachtlibelle.jpg",
+  "b": 500,
+  "h": 333,
+  "autor": "Böhringer Friedrich",
+  "lizenz": "CC BY-SA 2.5",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/2.5",
+  "seite": "https://commons.wikimedia.org/wiki/File:%E2%99%82_Geb%C3%A4nderte_Prachtlibelle_Calopteryx_splendens_4.JPG"
+ },
+ "t:plattbauch": {
+  "datei": "Libellula_depressa_qtl1.jpg",
+  "lokal": "t-plattbauch.jpg",
+  "b": 500,
+  "h": 347,
+  "autor": "Quartl",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Libellula_depressa_qtl1.jpg"
+ },
+ "t:stierkaefer": {
+  "datei": "Typhaeus_typhoeus_(M),_France.jpg",
+  "lokal": "t-stierkaefer.jpg",
+  "b": 500,
+  "h": 392,
+  "autor": "Siga",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Typhaeus_typhoeus_(M),_France.jpg"
+ },
+ "t:mantis": {
+  "datei": "Mantid_August_2007-2.jpg",
+  "lokal": "t-mantis.jpg",
+  "b": 500,
+  "h": 367,
+  "autor": "Alvesgaspar",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Mantid_August_2007-2.jpg"
+ },
+ "t:heupferd": {
+  "datei": "Heuschrecke-JR-T20-I11-2024-07-31.jpg",
+  "lokal": "t-heupferd.jpg",
+  "b": 500,
+  "h": 267,
+  "autor": "Johannes Robalotoff",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/4.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Heuschrecke-JR-T20-I11-2024-07-31.jpg"
+ },
+ "p:wiesensalbei": {
+  "datei": "Salvia_pratensis_LC0340.jpg",
+  "lokal": "p-wiesensalbei.jpg",
+  "b": 500,
+  "h": 750,
+  "autor": "Jörg Hempel",
+  "lizenz": "CC BY-SA 3.0 de",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "seite": "https://commons.wikimedia.org/wiki/File:Salvia_pratensis_LC0340.jpg"
+ },
+ "p:habichtskraut": {
+  "datei": "Hieracium_pilosella_(Mouse-ear).jpg",
+  "lokal": "p-habichtskraut.jpg",
+  "b": 500,
+  "h": 375,
+  "autor": "Игнатьев Сергей",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Hieracium_pilosella_(Mouse-ear).jpg"
+ },
+ "p:wolfsmilch": {
+  "datei": "Zypressenwolfsmilch01.jpg",
+  "lokal": "p-wolfsmilch.jpg",
+  "b": 500,
+  "h": 624,
+  "autor": "Anke Hüper , Karlsruhe",
+  "lizenz": "Public domain",
+  "lizenzlink": "",
+  "seite": "https://commons.wikimedia.org/wiki/File:Zypressenwolfsmilch01.jpg"
+ },
+ "p:rainfarn": {
+  "datei": "Tanacetum_vulgare_RF.jpg",
+  "lokal": "p-rainfarn.jpg",
+  "b": 500,
+  "h": 415,
+  "autor": "Robert Flogaus-Faust",
+  "lizenz": "CC BY 4.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by/4.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Tanacetum_vulgare_RF.jpg"
+ },
+ "p:schafgarbe": {
+  "datei": "Achillea_millefiolium_sp3.JPG",
+  "lokal": "p-schafgarbe.jpg",
+  "b": 500,
+  "h": 752,
+  "autor": "Benjamin Zwittnig",
+  "lizenz": "CC BY 2.5 si",
+  "lizenzlink": "https://creativecommons.org/licenses/by/2.5/si/deed.en",
+  "seite": "https://commons.wikimedia.org/wiki/File:Achillea_millefiolium_sp3.JPG"
+ },
+ "p:distel": {
+  "datei": "Carduus_nutans_sl1.jpg",
+  "lokal": "p-distel.jpg",
+  "b": 500,
+  "h": 667,
+  "autor": "Stefan.lefnaer",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/4.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Carduus_nutans_sl1.jpg"
+ },
+ "p:margerite": {
+  "datei": "Leucanthemum_vulgare_qtl1.jpg",
+  "lokal": "p-margerite.jpg",
+  "b": 500,
+  "h": 482,
+  "autor": "Quartl",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:Leucanthemum_vulgare_qtl1.jpg"
+ },
+ "p:graslilie": {
+  "datei": "Pajecznica_liliowata_Anthericum_lilago3.jpg",
+  "lokal": "p-graslilie.jpg",
+  "b": 500,
+  "h": 667,
+  "autor": "siehe Dateiseite",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "seite": "https://commons.wikimedia.org/wiki/File:Pajecznica_liliowata_Anthericum_lilago3.jpg"
+ },
+ "p:sumpfdotter": {
+  "datei": "2007-03-27Caltha_palustris01.jpg",
+  "lokal": "p-sumpfdotter.jpg",
+  "b": 500,
+  "h": 371,
+  "autor": "Wildfeuer",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0",
+  "seite": "https://commons.wikimedia.org/wiki/File:2007-03-27Caltha_palustris01.jpg"
+ },
+ "p:lichtnelke": {
+  "datei": "XN_Lychnis_flos_cuculi.jpg",
+  "lokal": "p-lichtnelke.jpg",
+  "b": 500,
+  "h": 380,
+  "autor": "Guido Gerding",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "seite": "https://commons.wikimedia.org/wiki/File:XN_Lychnis_flos_cuculi.jpg"
+ }
+}

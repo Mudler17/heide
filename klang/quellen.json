@@ -6,7 +6,8 @@
   "lizenzlink": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
   "seite": "https://commons.wikimedia.org/wiki/File:Woodlark_%28Lullula_arborea%29_%28W1CDR0001500_BD8%29.ogg",
   "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/da/Woodlark_%28Lullula_arborea%29_%28W1CDR0001500_BD8%29.ogg/Woodlark_%28Lullula_arborea%29_%28W1CDR0001500_BD8%29.ogg.mp3",
-  "laut": 0.5
+  "laut": 0.5,
+  "lokal": true
  },
  "nachtschwalbe": {
   "name": "Ziegenmelker",
@@ -15,7 +16,8 @@
   "lizenzlink": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
   "seite": "https://commons.wikimedia.org/wiki/File:European_Nightjar_%28Caprimulgus_europaeus%29_%28W1CDR0001526_BD23%29.ogg",
   "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/70/European_Nightjar_%28Caprimulgus_europaeus%29_%28W1CDR0001526_BD23%29.ogg/European_Nightjar_%28Caprimulgus_europaeus%29_%28W1CDR0001526_BD23%29.ogg.mp3",
-  "laut": 0.5
+  "laut": 0.5,
+  "lokal": true
  },
  "kauz": {
   "name": "Waldkauz",
@@ -51,7 +53,8 @@
   "lizenzlink": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
   "seite": "https://commons.wikimedia.org/wiki/File:Red_Deer_%28Cervus_elaphus%29_%28W1CDR0001424_BD3%29.ogg",
   "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/9b/Red_Deer_%28Cervus_elaphus%29_%28W1CDR0001424_BD3%29.ogg/Red_Deer_%28Cervus_elaphus%29_%28W1CDR0001424_BD3%29.ogg.mp3",
-  "laut": 0.8
+  "laut": 0.8,
+  "lokal": true
  },
  "kranich": {
   "name": "Kranich",
@@ -60,7 +63,8 @@
   "lizenzlink": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
   "seite": "https://commons.wikimedia.org/wiki/File:Grus_grus_hunneberget.ogg",
   "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c4/Grus_grus_hunneberget.ogg/Grus_grus_hunneberget.ogg.mp3",
-  "laut": 0.7
+  "laut": 0.7,
+  "lokal": true
  },
  "grille": {
   "name": "Feldgrille",
@@ -96,7 +100,8 @@
   "lizenzlink": "https://creativecommons.org/licenses/by-sa/3.0/deed.de",
   "seite": "https://commons.wikimedia.org/wiki/File:Great_Spotted_Woodpecker_drum.ogg",
   "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/40/Great_Spotted_Woodpecker_drum.ogg/Great_Spotted_Woodpecker_drum.ogg.mp3",
-  "laut": 0.6
+  "laut": 0.6,
+  "lokal": true
  },
  "gans": {
   "name": "Graugans",

@@ -55,8 +55,8 @@ with sync_playwright() as pw:
     pruefe('Mikrowelt: alle Lebewesen da', all(m.values()), m)
     s.evaluate("__t.verweilen();step(100,15)"); s.wait_for_timeout(1300); s.evaluate("step(100,10)")
     s.wait_for_function('__t.KLQ', timeout=10000, polling=250)
-    s.click('#rH'); s.click('#rPan [data-v=_t]')
-    pruefe('Ton lässt sich einschalten', s.evaluate('__t.AU.on'))
+    s.evaluate('__t.AU.on||document.querySelector("#rK").click()'); s.click('#rH')
+    pruefe('Ton ist an, der Knopf auch unter Mehr', s.evaluate('__t.AU.on') and s.inner_text('#rPan [data-v=_t]') == 'Ton an')
     r = s.evaluate("""async()=>{const o={};for(const k of Object.keys(__t.KLQ)){__t.klRuf(k);const b=await __t.KB[k].p;if(!b){o[k]='künstlich';continue}for(const q in __t.KLA_)delete __t.KLA_[q];const g=__t.klRuf(k),v=__t.KLA_[k];step(40,3);const a=__t.klOrt(k),q=a.h||a.o,e=__t.PO.e;o[k]=[b.duration.toFixed(1)+' s',g&&!!v&&!!v.p,Math.round(Math.hypot(q.x-e[0],q.z-e[2]))+' m',a.h?'Tier':'Ort'];if(v&&v.s)try{v.s.stop()}catch(x){}}return o}""")
     if o.ohne_netz: pruefe('ohne Netz: künstliche Rufe', all(v == 'künstlich' for v in r.values()), r)
     else: pruefe('zwölf Stimmen laden und spielen räumlich', len(r) == 12 and all(isinstance(v, list) and v[1] for v in r.values()), r)
@@ -75,10 +75,11 @@ with sync_playwright() as pw:
     bild('menue')
     fehlt = s.evaluate("[...Object.keys(__t.TI).map(k=>'t:'+k),...Object.keys(__t.PF).map(k=>'p:'+k),...Object.keys(__t.MT).map(k=>'m:'+k)].filter(k=>!__t.BILD[k])")
     pruefe('jede Art hat ein Foto', not fehlt, fehlt)
+    import json; q_ = W / 'bilder' / 'quellen.json'; eigen = json.loads(q_.read_text(encoding='utf8')) if q_.exists() else {}
     for k in ('t:star', 'p:natternkopf'):
         s.evaluate("k=>__t.info(k)", k); s.wait_for_timeout(1200)
         f = s.evaluate("(()=>{const f=document.querySelector('#dlg .foto.da');return f?f.innerText:null})()")
-        pruefe(f'Foto in {k}', f is None if o.ohne_netz else f == 'Foto: Erika Muster, CC BY-SA 4.0, Wikimedia Commons', f); bild('foto-' + k[2:])
+        pruefe(f'Foto in {k}', f is None if o.ohne_netz else f == (f"Foto: {eigen[k]['autor']}, {eigen[k]['lizenz']}, Wikimedia Commons" if k in eigen else 'Foto: Erika Muster, CC BY-SA 4.0, Wikimedia Commons'), f); bild('foto-' + k[2:])
     if o.ohne_netz: pruefe('ohne Netz: kein leerer Rahmen', s.evaluate("!document.querySelector('#dlg .foto')"))
     s.evaluate("document.querySelector('#iX').click();step(40,2);for(const n in __t.MO.holz[4])__t.mikG()[n]=1;__t.mikroAuf('holz');step(40,5);document.querySelector('#mik [data-n]').click();step(40,3)"); s.wait_for_timeout(1200)
     if not o.ohne_netz: pruefe('Foto in der Mikrowelt', s.evaluate("!!document.querySelector('#mik .foto.da')"))

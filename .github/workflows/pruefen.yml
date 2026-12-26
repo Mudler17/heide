@@ -8,7 +8,7 @@ permissions:
 jobs:
   pruefen:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -18,4 +18,5 @@ jobs:
       - run: python tests/pruefen.py
       - run: python tests/verhalten.py --lang 20
       - run: python tests/stimmigkeit.py
+      - run: python tests/dichte_ton.py
       - run: python tests/pruefen.py --live

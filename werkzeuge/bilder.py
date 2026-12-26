@@ -8,6 +8,13 @@ import html, json, pathlib, re, sys, urllib.parse
 from netz import hole
 W = pathlib.Path(__file__).resolve().parent.parent; Z = W / 'bilder'
 
+def urheber(s):
+    """Nur der Name: Hinweise an Nachnutzer und Ortsangaben gehören nicht in die Bildzeile."""
+    s = text(s)
+    m = re.match(r'Please report references to (\w+)', s)
+    if m: return 'Commons-Nutzer ' + m[1].capitalize()
+    return re.split(r'\s+(?:Depicted place|\( ?Original text)\b', s)[0][:120].strip()
+
 def liste():
     t = (W / 'quelle/js/09a-bilder.js').read_text(encoding='utf8').split('fromEntries(`')[1].split('`')[0]
     return dict(z.split(': ', 1) for z in t.strip().split('\n'))
@@ -45,7 +52,7 @@ def laden():
             d = hole(i['thumburl']); typ = '.png' if d[:4] == b'\x89PNG' else '.webp' if d[8:12] == b'WEBP' else '.jpg'
             if len(d) < 2000: raise ValueError('zu klein')
             lokal = k.replace(':', '-') + typ; (Z / lokal).write_bytes(d)
-            neu[k] = {'datei': f, 'lokal': lokal, 'b': i['thumbwidth'], 'h': i['thumbheight'], 'autor': text(m.get('Attribution') or m.get('Artist'))[:120] or 'Commons-Nutzer ' + i['user'], 'lizenz': text(m.get('LicenseShortName')) or 'siehe Dateiseite', 'lizenzlink': re.sub(r'^(http:)?//', 'https://', m.get('LicenseUrl', '')), 'seite': i['descriptionurl']}
+            neu[k] = {'datei': f, 'lokal': lokal, 'b': i['thumbwidth'], 'h': i['thumbheight'], 'autor': urheber(m.get('Attribution') or m.get('Artist')) or 'Commons-Nutzer ' + i['user'], 'lizenz': text(m.get('LicenseShortName')) or 'siehe Dateiseite', 'lizenzlink': re.sub(r'^(http:)?//', 'https://', m.get('LicenseUrl', '')), 'seite': i['descriptionurl']}
             print('ok', k, len(d), flush=True); sichern()
         except Exception as e: fehlt.append(k); print('ausgelassen', k, repr(e), flush=True)      # die App lädt dieses Bild dann direkt von Commons
     sichern(); print(f'{len(neu)} von {len(B)} Fotos liegen im Ordner bilder/.', 'Es fehlen: ' + ', '.join(fehlt) if fehlt else '')

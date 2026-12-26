@@ -38,6 +38,8 @@ with sync_playwright() as pw:
     pruefe('Regen: keine Falter und Eidechsen, aber Unken', not r['falter'] and not r['eidechse'] and r['unke'], r)
     r = s.evaluate("()=>{const f=[];for(let m=0;m<12;m++){monat(m,12);f.push([5,3].map(k=>__t.herdeDa(k)))}return f}")
     pruefe('Kraniche und Schafe fehlen im Januar und Dezember', r[0] == [False, False] and r[11] == [False, False] and r[5] == [True, True], r)
+    r = s.evaluate("""()=>{const t=__t,o=[0,0,0,0];t.ui.unit=1;monat(3,10.5);for(let q=1;q<200;q++){t.G.seed=q;const da=t.wetterF('grossfuchs')>0,warm=t.grad()>=10;o[warm?(da?0:1):(da?2:3)]++}t.ui.unit=4;return o}""")
+    pruefe('Großer Fuchs fliegt nur an warmen Apriltagen', r[0] and r[3] and not r[1] and not r[2], r)
     # 3 Räuber und Beute: 13 Orte, je mehrere Minuten bei Tag, Dämmerung und Nacht
     r = s.evaluate("""()=>{const t=__t,x={},wer=new Set();let n=0;t.ui.unit=1;for(const p of t.PTS)for(const h of[12,21.3,23.5]){monat(5,h);t.GA.length=0;t.flyTo(p);step(100,50);for(let i=0;i<30;i++){for(const q in t.SPERR)t.SPERR[q]=0;step(1500,2);const A=t.GA.filter(g=>!g.fl);n++;for(const g of A){wer.add(g.k);for(const e of A)if(t.FB[g.k]&&t.FB[g.k][e.k])x[g.k+'+'+e.k]=1}}}t.ui.unit=4;return{blicke:n,arten:wer.size,zusammen:Object.keys(x)}}""")
     pruefe('Räuber und Beute nicht zugleich', not r['zusammen'] and r['arten'] > 40, r)

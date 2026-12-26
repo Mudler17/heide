@@ -14,7 +14,10 @@ const gp=WebGL2RenderingContext.prototype;for(const k of['drawElements','drawArr
 window.step=(ms,n=1,m=0)=>{for(let i=0;i<n;i++){window.__skip=!(m&&i===n-1);window.__T+=ms;const q=window.__q;window.__q=[];q.forEach(f=>f(window.__T))}};
 /* setzt eine Art aus und beobachtet sie */
 window.schau=(k,monat,orte,sek,uhr)=>{const t=__t,e={art:k,da:0};t.setSpeed&&t.setSpeed(0);for(const ort of orte){
-  t.G.m=monat;t.acc=(14+(uhr||10.5)/24)/[31,28,31,30,31,30,31,31,30,31,30,31][monat];t.applyScene();t.flyTo(t.PTS.find(p=>p.k===ort));step(100,70);t.applyScene();step(50,2);
+  t.G.m=monat;t.acc=(14+(uhr||10.5)/24)/[31,28,31,30,31,30,31,31,30,31,30,31][monat];t.applyScene();
+  /* Das Wetter hängt am Zufall des Spielstands. Hier zählt das Verhalten, also einen Tag wählen, an dem die Art auch unterwegs ist */
+  for(let q=1;q<500&&t.grad()<t.warmAb(k)+2;q++)t.G.seed=q;
+  t.flyTo(t.PTS.find(p=>p.k===ort));step(100,70);t.applyScene();step(50,2);
   let g=null;for(let v=0;v<60&&!g;v++){for(const q in t.SPERR)t.SPERR[q]=0;t.GA.length=0;g=nurArt(k);if(!g){t.cam.vy+=.35}}
   if(!g)continue;e.da++;e.ort=ort;const S=e.txt=e.txt||{};let n=e.n||0,letzt={},sprung=e.sprung||0,nan=e.nan||0,hoch=e.hoch||0,tief=e.tief||0,luft=e.luft||0,wege=e.wege||0;const o0=[g.x,g.z];
   for(let i=0;i<sek*20;i++){g.t0=__T;g.dau=1e9;for(let j=t.GA.length-1;j>=0;j--)if(t.GA[j]!==g)t.GA.splice(j,1);step(50,1);const H=t.hit.filter(h=>h.g===g);if(!H.length)continue;const h=H[0];n++;const b=t.hAt(h.x,h.z);if(!isFinite(h.x+h.y+h.z))nan++;

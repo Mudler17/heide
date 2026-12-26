@@ -22,4 +22,5 @@ jobs:
       - run: python tests/wetter_spuren.py
       - run: python tests/zeitfenster.py
       - run: python tests/tiere3d.py
+      - run: python tests/touren.py
       - run: python tests/pruefen.py --live

@@ -24,7 +24,7 @@ with sync_playwright() as pw:
     lauf = lambda ms=100, n=10: s.evaluate(f'()=>step({ms},{n})')
     bild('start'); s.evaluate("()=>document.querySelector('#m5').click()")
     TK = s.evaluate('Object.keys(__t.TOUR)')
-    pruefe('Auswahl zeigt alle', s.locator('#dlg [data-t]').count() == len(TK) >= 6, s.locator('#dlg [data-t] small').all_inner_texts()); bild('auswahl')
+    pruefe('Auswahl zeigt alle', s.locator('#dlg [data-t]').count() == len(TK) >= 6, s.locator('#dlg [data-t] small').all_inner_texts()); bild('auswahl'); s.evaluate("()=>document.querySelector('#tT').click()"); s.wait_for_timeout(900); bild('tontest')
     pruefe('Orte und Stimmen gibt es', s.evaluate("""()=>{const o=[];for(const [k,T] of Object.entries(__t.TOUR))T.S.forEach((S,i)=>{if(S.herde==null&&!__t.PTS.find(p=>p.k===S.p))o.push(k+i+' Ort');for(const z of S.t)if(Array.isArray(z)){if(z[1].s&&!__t.VO[z[1].s])o.push(k+i+z[1].s);if(z[1].g&&!__t.TI[z[1].g])o.push(k+i+z[1].g)}});return o}""") == [])
     T0 = s.evaluate('JSON.stringify(__t.TOUR)')
     for n, k in enumerate([o.nur] if o.nur else TK):

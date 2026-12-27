@@ -7,7 +7,7 @@ Läuft auf https://heide.ki-kernel.de, die Testfassung auf https://heide.ki-kern
 | `quelle/` | der eigentliche Quelltext: Seite, Stil und JavaScript in Teilen |
 | `werkzeuge/` | `bauen.py` setzt die Seite zusammen, `gelaende.py` und `klaenge.py` holen Daten |
 | `daten/` | Gelände in 5-Meter-Schritten (entsteht durch den Ablauf „Gelände und Klänge holen“) |
-| `klang/` | Quellen und Lizenzen der Tierstimmen |
+| `klang/` | Quellen und Lizenzen der Tierstimmen. `klang/streifzug/`: daraus geschnittene Rufe (CC BY-SA wie das Original) und drei künstliche, erzeugt mit `werkzeuge/rufe.py` |
 | `bilder/` | Fotos von Wikimedia Commons (Urheber und Lizenz in `quellen.json`), vom Ablauf „Gelände und Klänge holen“ geladen. Fehlen sie, lädt die App sie direkt von Commons. Übersicht: `BILDER.md` |
 
 Im Startmenü lässt sich zwischen Haupt- und Testfassung wechseln. „App auf diesem Gerät prüfen“ testet Grafik, Tempo, Menüs, Fotos, Stimmen, Gelände und Speicher.

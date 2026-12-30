@@ -68,6 +68,8 @@ t:rotmilan: Milvus_milvus_R(ThKraft).jpg
 t:rohrweihe: Circus_aeruginosus_flight_frontal_crop.jpg
 t:baumfalke: Eurasian_Hobby_(14574008925)_(cropped).jpg
 t:weissstorch: Ciconia_ciconia_(aka).jpg
+t:schwarzstorch: Cigogne_noire_DSCF2207.jpg
+t:pirol: Loriot_d'Europe_-_Flickr_-_Philippe_Garcelon,_crop.jpg
 t:graugans: Greylag-Goose.jpg
 t:kiebitz: Northern-Lapwing-Vanellus-vanellus_crop.jpg
 t:bekassine: Gallinago_gallinago_a1.JPG

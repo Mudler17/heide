@@ -24,4 +24,5 @@ jobs:
       - run: python tests/tiere3d.py
       - run: python tests/touren.py
       - run: python tests/touren_ton.py
+      - run: python tests/schautafel.py
       - run: python tests/pruefen.py --live

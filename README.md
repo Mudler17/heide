@@ -23,3 +23,5 @@ Im Startmenü lässt sich zwischen Haupt- und Testfassung wechseln. „App auf d
 Gelände: © GeoBasis-DE/LGB, dl-de/by-2-0 (Daten verändert).
 Tierstimmen: Wikimedia Commons, CC BY-SA, einzeln genannt in `klang/quellen.json`.
 Karte: © OpenStreetMap-Mitwirkende (ODbL).
+
+Schautafeln: `quelle/js/14d-schautafel.js`. `TAF_ORT` nennt die Leitarten je Standort, `TAF_M` den Bildausschnitt im Kreis.
